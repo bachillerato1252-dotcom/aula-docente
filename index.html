@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Методическая библиотека испанского языка для 8, 10 и 11 классов.">
   <title>Español · Aula docente</title><link rel="stylesheet" href="style.css">
-  <script defer src="holiday.js"></script><script defer src="catalog.js"></script><script defer src="app.js"></script>
+  <script defer src="holiday.js"></script><script defer src="catalog.js"></script><script defer src="media-bundles.js"></script><script defer src="app.js"></script>
 </head>
 <body>
   <header class="topbar"><div class="top-inner">
@@ -20,7 +20,7 @@
           <div class="holiday-greeting" aria-label="Новогоднее поздравление"><span aria-hidden="true">✦</span><strong>¡Felices fiestas!</strong><span id="holiday-message">С наступающим Новым годом!</span></div>
         </div>
         <div class="hero-panel"><div class="hero-panel-top"><span class="label">КАТАЛОГ МАТЕРИАЛОВ</span><span class="stackicon" aria-hidden="true">▤</span></div>
-          <div class="hero-stats"><div><strong id="material-count">—</strong><span>учебных материалов</span></div><div><strong id="key-count">—</strong><span>файлов для учителя</span></div></div>
+          <div class="hero-stats"><div><strong id="material-count">—</strong><span>файлов для уроков</span></div><div><strong id="key-count">—</strong><span>файлов для учителя</span></div></div>
           <div class="hero-period"><span>8, 10, 11 КЛАССЫ</span><span id="total-count">—</span></div>
         </div>
       </div>
@@ -39,8 +39,8 @@
           <fieldset><legend><label for="type-filter">Вид материала</label></legend><select id="type-filter"><option value="all">Все виды</option></select></fieldset>
           <fieldset id="group-container" hidden><legend><label for="group-filter">Тематический раздел</label></legend><select id="group-filter"><option value="all">Все разделы</option></select></fieldset>
           <fieldset><legend><label for="topic-filter">Тема</label></legend><select id="topic-filter"><option value="all">Все темы</option></select></fieldset>
-          <fieldset><legend>Способ доступа</legend><label class="check"><input type="checkbox" id="local-only"> Готовые файлы для скачивания</label></fieldset>
-          <div class="filter-note"><span class="note-icon">i</span><p>Файлы с Google Диска открываются с исходными правами доступа. Разделённые Word- и PDF-файлы скачиваются прямо с сайта. Для 8 класса неделя указана, если известна дата материала.</p></div>
+          <fieldset><legend>Способ доступа</legend><label class="check"><input type="checkbox" id="local-only"> Готовые файлы для скачивания</label><div id="media-filter"><label class="check media-check"><input type="checkbox" id="media-only"> С аудио или видео</label></div></fieldset>
+          <div class="filter-note"><span class="note-icon">i</span><p>Файлы с Google Диска открываются с исходными правами доступа. Разделённые Word- и PDF-файлы скачиваются прямо с сайта. Связанные задания и записи собраны в комплекты. Для 8 класса неделя указана, если известна дата материала.</p></div>
         </aside>
         <section class="results" aria-labelledby="section-heading">
           <div class="result-head"><div><h2 id="section-heading">Материалы к урокам</h2><p id="section-description">Задания и дополнительные материалы для учеников.</p></div></div>
@@ -53,5 +53,10 @@
       </div>
     </div>
   </main>
+  <dialog id="file-preview" class="file-preview" aria-labelledby="preview-title">
+    <div class="preview-head"><div class="preview-head-copy"><p id="preview-kind" class="preview-kind"></p><h2 id="preview-title"></h2></div><button id="preview-close" class="preview-close" type="button" aria-label="Закрыть предпросмотр" autofocus>×</button></div>
+    <div id="preview-content" class="preview-content"></div>
+    <div class="preview-footer"><p id="preview-note"></p><div id="preview-actions" class="preview-actions"></div></div>
+  </dialog>
   <footer><div class="footer-inner"><span><b>Aula docente</b> · Библиотека материалов по испанскому языку</span><span>Учебный год 2026–2027</span></div></footer>
 </body></html>
