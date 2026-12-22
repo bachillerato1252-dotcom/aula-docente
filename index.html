@@ -3,53 +3,72 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Методическая библиотека испанского языка для 8, 10 и 11 классов.">
-  <title>Español · Aula docente</title><link rel="stylesheet" href="style.css">
-  <script defer src="holiday.js"></script><script defer src="catalog.js"></script><script defer src="media-bundles.js"></script><script defer src="app.js"></script>
+  <title>Español · Aula docente</title>
+  <link rel="stylesheet" href="style.css?v=portal-1">
+  <script defer src="holiday.js"></script><script defer src="catalog.js"></script><script defer src="media-bundles.js"></script><script defer src="portal-data.js?v=1"></script><script defer src="app.js?v=portal-1"></script>
 </head>
 <body>
   <header class="topbar"><div class="top-inner">
     <a class="brand" href="#materials" aria-label="На главную"><span class="brandmark">ñ</span><span class="brand-name">Aula docente<span>ESPAÑOL</span></span></a>
-    <div class="top-right"><span class="private"><span class="statusdot"></span> Библиотека для преподавателей</span></div>
+    <div class="top-right"><span class="school-label">Испанский язык · 8, 10, 11 классы</span><a class="header-favorites" href="#favorites"><span aria-hidden="true">☆</span> Избранное</a></div>
   </div></header>
   <main>
     <section class="intro">
-      <div class="holiday-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="holiday-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
       <div class="intro-inner">
-        <div class="hero-copy"><p class="eyebrow">ИСПАНСКИЙ ЯЗЫК · 8, 10 И 11 КЛАССЫ</p><h1>Методическая<br class="desktop"> библиотека</h1>
-          <p>Рабочие листы, задания к урокам, контрольным и ЕГЭ. Ключи и методические рекомендации — отдельно.</p>
+        <div class="hero-copy"><h1>Методическая библиотека</h1>
+          <p>Готовые задания, аудио и видео, ключи для преподавателей испанского языка.</p>
           <div class="holiday-greeting" aria-label="Новогоднее поздравление"><span aria-hidden="true">✦</span><strong>¡Felices fiestas!</strong><span id="holiday-message">С наступающим Новым годом!</span></div>
         </div>
-        <div class="hero-panel"><div class="hero-panel-top"><span class="label">КАТАЛОГ МАТЕРИАЛОВ</span><span class="stackicon" aria-hidden="true">▤</span></div>
-          <div class="hero-stats"><div><strong id="material-count">—</strong><span>файлов для уроков</span></div><div><strong id="key-count">—</strong><span>файлов для учителя</span></div></div>
-          <div class="hero-period"><span>8, 10, 11 КЛАССЫ</span><span id="total-count">—</span></div>
-        </div>
+        <div class="hero-stats"><div><strong id="material-count">—</strong><span>файлов для уроков</span></div><div><strong id="key-count">—</strong><span>файлов для учителя</span></div><div class="stat-total"><strong id="total-count">—</strong><span>всего в каталоге</span></div></div>
       </div>
     </section>
     <div class="content">
+      <div class="search-panel">
+        <label class="sr-only" for="search">Поиск на русском или испанском языке</label><span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg></span>
+        <input id="search" type="search" autocomplete="off" placeholder="Например: профессии, familia, subjuntivo…">
+        <button id="clear-search" type="button" hidden aria-label="Очистить поиск">×</button>
+      </div>
       <nav class="tabs" aria-label="Разделы каталога">
-        <button id="tab-materials" class="tab active" data-role="student" type="button" aria-pressed="true"><span class="tabicon">▤</span> Материалы <span class="tabcount" id="student-tab-count"></span></button>
-        <button id="tab-keys" class="tab" data-role="key" type="button" aria-pressed="false"><span class="tabicon">⌑</span> Ключи и методика <span class="tabcount" id="key-tab-count"></span></button>
-        <button id="tab-review" class="tab" data-role="archive" type="button" aria-pressed="false"><span class="tabicon">◷</span> На подготовке <span class="tabcount" id="archive-tab-count"></span></button>
-        <button id="tab-sources" class="tab" data-role="source" type="button" aria-pressed="false"><span class="tabicon">▱</span> Исходники <span class="tabcount" id="source-tab-count"></span></button>
+        <button id="tab-materials" class="tab active" data-role="student" type="button" aria-pressed="true">Материалы <span class="tabcount" id="student-tab-count"></span></button>
+        <button id="tab-keys" class="tab" data-role="key" type="button" aria-pressed="false">Ключи и методика <span class="tabcount" id="key-tab-count"></span></button>
+        <button id="tab-new" class="tab" data-role="recent" type="button" aria-pressed="false">Новое <span class="tabcount" id="recent-tab-count"></span></button>
+        <button id="tab-favorites" class="tab" data-role="favorites" type="button" aria-pressed="false">Избранное <span class="tabcount" id="favorites-tab-count"></span></button>
+        <button id="tab-review" class="tab" data-role="archive" type="button" aria-pressed="false">На подготовке <span class="tabcount" id="archive-tab-count"></span></button>
+        <button id="tab-sources" class="tab" data-role="source" type="button" aria-pressed="false">Исходники <span class="tabcount" id="source-tab-count"></span></button>
+      </nav>
+      <nav class="collections" aria-label="Специальные подборки" id="collections">
+        <button data-collection="all" type="button" aria-pressed="true">Все материалы</button>
+        <button data-collection="exam" type="button" aria-pressed="false">ЕГЭ</button>
+        <button data-collection="olymp" type="button" aria-pressed="false">Олимпиада</button>
+        <button data-collection="grammar" type="button" aria-pressed="false">Грамматический практикум</button>
+        <button data-collection="audio" type="button" aria-pressed="false">Аудиотека</button>
+        <button data-collection="video" type="button" aria-pressed="false">Видеотека</button>
+        <button data-collection="literature" type="button" aria-pressed="false">Литературная гостиная</button>
+        <button data-collection="press" type="button" aria-pressed="false">Пресса и дискуссия</button>
       </nav>
       <div class="library-layout">
         <aside class="filters" aria-label="Фильтры каталога">
-          <div class="filter-head"><h2>Фильтры</h2><button class="reset" id="reset" type="button">Сбросить</button></div>
-          <fieldset><legend>Класс</legend><div class="segmented" id="grade-filter"><button class="selected" type="button" data-value="all" aria-pressed="true">Все</button><button type="button" data-value="8" aria-pressed="false">8</button><button type="button" data-value="10" aria-pressed="false">10</button><button type="button" data-value="11" aria-pressed="false">11</button></div></fieldset>
-          <fieldset><legend><label for="week-filter">Учебная неделя</label></legend><select id="week-filter"><option value="all">Все недели</option></select></fieldset>
-          <fieldset><legend><label for="type-filter">Вид материала</label></legend><select id="type-filter"><option value="all">Все виды</option></select></fieldset>
-          <fieldset id="group-container" hidden><legend><label for="group-filter">Тематический раздел</label></legend><select id="group-filter"><option value="all">Все разделы</option></select></fieldset>
-          <fieldset><legend><label for="topic-filter">Тема</label></legend><select id="topic-filter"><option value="all">Все темы</option></select></fieldset>
-          <fieldset><legend>Способ доступа</legend><label class="check"><input type="checkbox" id="local-only"> Готовые файлы для скачивания</label><div id="media-filter"><label class="check media-check"><input type="checkbox" id="media-only"> С аудио или видео</label></div></fieldset>
-          <div class="filter-note"><span class="note-icon">i</span><p>Файлы с Google Диска открываются с исходными правами доступа. Разделённые Word- и PDF-файлы скачиваются прямо с сайта. Связанные задания и записи собраны в комплекты. Для 8 класса неделя указана, если известна дата материала.</p></div>
+          <div class="filter-head"><h2>Фильтры</h2><button class="reset" id="reset" type="button">Сбросить</button><button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-fields">Настроить фильтры <span aria-hidden="true">⌄</span></button></div>
+          <div id="filter-fields" class="filter-fields">
+            <fieldset><legend>Класс</legend><div class="segmented" id="grade-filter"><button class="selected" type="button" data-value="all" aria-pressed="true">Все</button><button type="button" data-value="8" aria-pressed="false">8</button><button type="button" data-value="10" aria-pressed="false">10</button><button type="button" data-value="11" aria-pressed="false">11</button></div></fieldset>
+            <fieldset><legend><label for="week-filter">Учебная неделя</label></legend><select id="week-filter"><option value="all">Все недели</option></select></fieldset>
+            <fieldset><legend><label for="group-filter">Тематический раздел</label></legend><select id="group-filter"><option value="all">Все разделы</option></select></fieldset>
+            <fieldset><legend><label for="type-filter">Вид материала</label></legend><select id="type-filter"><option value="all">Все виды</option></select></fieldset>
+            <fieldset><legend><label for="topic-filter">Тема</label></legend><select id="topic-filter"><option value="all">Все темы</option></select></fieldset>
+            <fieldset id="exam-field" hidden><legend><label for="exam-filter">Формат ЕГЭ</label></legend><select id="exam-filter"><option value="all">Все задания ЕГЭ</option></select></fieldset>
+            <fieldset id="status-field"><legend><label for="status-filter">Комплектность</label></legend><select id="status-filter"><option value="all">Все материалы</option><option value="complete">Задание + запись + материалы учителя</option><option value="paired">Задание + материалы учителя / запись + сценарий</option><option value="incomplete">Неполные комплекты</option><option value="standalone">Отдельные материалы</option></select></fieldset>
+            <fieldset><legend>Доступ</legend><label class="check"><input type="checkbox" id="local-only"> Есть файл для скачивания</label><div id="media-filter"><label class="check media-check"><input type="checkbox" id="media-only"> Есть аудио или видео</label></div></fieldset>
+            <p class="filter-note">Файлы на Google Диске открываются с исходными правами доступа. Ключи доступны по ссылке, как и остальная библиотека.</p>
+          </div>
         </aside>
         <section class="results" aria-labelledby="section-heading">
-          <div class="result-head"><div><h2 id="section-heading">Материалы к урокам</h2><p id="section-description">Задания и дополнительные материалы для учеников.</p></div></div>
-          <div class="search-wrap"><label class="sr-only" for="search">Поиск по названию или теме материала</label><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по названию, теме или виду задания…"><button id="clear-search" type="button" hidden aria-label="Очистить поиск">×</button></div>
-          <div class="result-line"><span id="result-count" role="status" aria-live="polite"></span><label class="sort-label">Сортировка <select id="sort"><option value="prepared">Готовые вначале</option><option value="week">По неделям</option><option value="name">По названию</option></select></label></div>
+          <div class="result-head"><div><h2 id="section-heading">Материалы к урокам</h2><p id="section-description">Задания и дополнительные материалы.</p></div></div>
+          <div class="active-filters" id="active-filters" aria-label="Активные фильтры"></div>
+          <div class="result-line"><span id="result-count" role="status" aria-live="polite"></span><label class="sort-label">Сортировка <select id="sort"><option value="prepared">Готовые вначале</option><option value="recent">Недавно обновлены</option><option value="week">По неделям</option><option value="name">По теме</option></select></label></div>
           <div id="grid" class="cards"></div>
-          <nav id="pagination" class="pagination" aria-label="Страницы каталога" hidden><button type="button" id="prev-page">Назад</button><span id="page-info"></span><button type="button" id="next-page">Далее</button></nav>
-          <div id="empty" class="empty" hidden><h3>Материалы не найдены</h3><p>Попробуйте изменить запрос или сбросить фильтры.</p><button class="empty-reset" type="button">Сбросить фильтры</button></div>
+          <nav id="pagination" class="pagination" aria-label="Страницы каталога" hidden><button type="button" id="prev-page">← Назад</button><label class="page-jump"><span class="sr-only">Номер страницы</span><select id="page-select"></select></label><span id="page-info"></span><button type="button" id="next-page">Далее →</button></nav>
+          <div id="empty" class="empty" hidden><h3 id="empty-title">Материалы не найдены</h3><p id="empty-note">Попробуйте изменить запрос или сбросить фильтры.</p><button class="empty-reset" type="button">Сбросить фильтры</button></div>
         </section>
       </div>
     </div>
@@ -57,7 +76,9 @@
   <dialog id="file-preview" class="file-preview" aria-labelledby="preview-title">
     <div class="preview-head"><div class="preview-head-copy"><p id="preview-kind" class="preview-kind"></p><h2 id="preview-title"></h2></div><button id="preview-close" class="preview-close" type="button" aria-label="Закрыть предпросмотр" autofocus>×</button></div>
     <div id="preview-content" class="preview-content"></div>
-    <div class="preview-footer"><p id="preview-note"></p><div id="preview-actions" class="preview-actions"></div></div>
+    <div id="preview-footer" class="preview-footer"><p id="preview-note"></p><div id="preview-actions" class="preview-actions"></div></div>
   </dialog>
+  <dialog id="kit-dialog" class="kit-dialog" aria-labelledby="kit-title"><div class="preview-head"><div><p class="preview-kind" id="kit-kind"></p><h2 id="kit-title"></h2></div><button class="preview-close" type="button" id="kit-close" aria-label="Закрыть комплект">×</button></div><div id="kit-content" class="kit-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <footer><div class="footer-inner"><span><b>Aula docente</b> · Библиотека материалов по испанскому языку</span><span>Учебный год 2026–2027</span></div></footer>
 </body></html>
