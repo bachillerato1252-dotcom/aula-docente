@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Методическая библиотека испанского языка для 8, 10 и 11 классов.">
+  <title>Español · Aula docente</title><link rel="stylesheet" href="style.css">
+  <script defer src="holiday.js"></script><script defer src="catalog.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <a class="brand" href="#materials" aria-label="На главную"><span class="brandmark">ñ</span><span class="brand-name">Aula docente<span>ESPAÑOL</span></span></a>
+    <div class="top-right"><span class="private"><span class="statusdot"></span> Библиотека для преподавателей</span></div>
+  </div></header>
+  <main>
+    <section class="intro">
+      <div class="holiday-garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="intro-inner">
+        <div class="hero-copy"><p class="eyebrow">ИСПАНСКИЙ ЯЗЫК · 8, 10 И 11 КЛАССЫ</p><h1>Методическая<br class="desktop"> библиотека</h1>
+          <p>Рабочие листы, задания к урокам, контрольным и ЕГЭ. Ключи и методические рекомендации — отдельно.</p>
+          <div class="holiday-greeting" aria-label="Новогоднее поздравление"><span aria-hidden="true">✦</span><strong>¡Felices fiestas!</strong><span id="holiday-message">С наступающим Новым годом!</span></div>
+        </div>
+        <div class="hero-panel"><div class="hero-panel-top"><span class="label">КАТАЛОГ МАТЕРИАЛОВ</span><span class="stackicon" aria-hidden="true">▤</span></div>
+          <div class="hero-stats"><div><strong id="material-count">—</strong><span>учебных материалов</span></div><div><strong id="key-count">—</strong><span>файлов для учителя</span></div></div>
+          <div class="hero-period"><span>8, 10, 11 КЛАССЫ</span><span id="total-count">—</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="content">
+      <nav class="tabs" aria-label="Разделы каталога">
+        <button id="tab-materials" class="tab active" data-role="student" type="button" aria-pressed="true"><span class="tabicon">▤</span> Материалы <span class="tabcount" id="student-tab-count"></span></button>
+        <button id="tab-keys" class="tab" data-role="key" type="button" aria-pressed="false"><span class="tabicon">⌑</span> Ключи и методика <span class="tabcount" id="key-tab-count"></span></button>
+        <button id="tab-review" class="tab" data-role="archive" type="button" aria-pressed="false"><span class="tabicon">◷</span> На подготовке <span class="tabcount" id="archive-tab-count"></span></button>
+      </nav>
+      <div class="library-layout">
+        <aside class="filters" aria-label="Фильтры каталога">
+          <div class="filter-head"><h2>Фильтры</h2><button class="reset" id="reset" type="button">Сбросить</button></div>
+          <fieldset><legend>Класс</legend><div class="segmented" id="grade-filter"><button class="selected" type="button" data-value="all" aria-pressed="true">Все</button><button type="button" data-value="8" aria-pressed="false">8</button><button type="button" data-value="10" aria-pressed="false">10</button><button type="button" data-value="11" aria-pressed="false">11</button></div></fieldset>
+          <fieldset><legend><label for="week-filter">Учебная неделя</label></legend><select id="week-filter"><option value="all">Все недели</option></select></fieldset>
+          <fieldset><legend><label for="type-filter">Вид материала</label></legend><select id="type-filter"><option value="all">Все виды</option></select></fieldset>
+          <fieldset id="group-container" hidden><legend><label for="group-filter">Тематический раздел</label></legend><select id="group-filter"><option value="all">Все разделы</option></select></fieldset>
+          <fieldset><legend><label for="topic-filter">Тема</label></legend><select id="topic-filter"><option value="all">Все темы</option></select></fieldset>
+          <fieldset><legend>Способ доступа</legend><label class="check"><input type="checkbox" id="local-only"> Готовые файлы для скачивания</label></fieldset>
+          <div class="filter-note"><span class="note-icon">i</span><p>Файлы с Google Диска открываются с исходными правами доступа. Разделённые Word- и PDF-файлы скачиваются прямо с сайта. Для 8 класса неделя указана, если известна дата материала.</p></div>
+        </aside>
+        <section class="results" aria-labelledby="section-heading">
+          <div class="result-head"><div><h2 id="section-heading">Материалы к урокам</h2><p id="section-description">Задания и дополнительные материалы для учеников.</p></div></div>
+          <div class="search-wrap"><label class="sr-only" for="search">Поиск по названию или теме материала</label><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по названию, теме или виду задания…"><button id="clear-search" type="button" hidden aria-label="Очистить поиск">×</button></div>
+          <div class="result-line"><span id="result-count" role="status" aria-live="polite"></span><label class="sort-label">Сортировка <select id="sort"><option value="prepared">Готовые вначале</option><option value="week">По неделям</option><option value="name">По названию</option></select></label></div>
+          <div id="grid" class="cards"></div>
+          <nav id="pagination" class="pagination" aria-label="Страницы каталога" hidden><button type="button" id="prev-page">Назад</button><span id="page-info"></span><button type="button" id="next-page">Далее</button></nav>
+          <div id="empty" class="empty" hidden><h3>Материалы не найдены</h3><p>Попробуйте изменить запрос или сбросить фильтры.</p><button class="empty-reset" type="button">Сбросить фильтры</button></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer><div class="footer-inner"><span><b>Aula docente</b> · Библиотека материалов по испанскому языку</span><span>Учебный год 2026–2027</span></div></footer>
+</body></html>
