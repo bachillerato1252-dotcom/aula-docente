@@ -133,13 +133,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Контрольная работа — Сказка «Король-дракон»: профессии и путешествия — № 3 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "PDF",
     "url": "https://drive.google.com/file/d/1mOS3xoRU6h2ur79kk3mOj6Y1O58WFpYg/view?usp=drivesdk",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Сказка «Король-дракон»: профессии и путешествия",
-    "previousTitle": "Контрольная работа № 3"
+    "previousTitle": "Контрольная работа № 3",
+    "relatedIds": [
+      "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-student",
+      "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-key"
+    ]
   },
   {
     "id": "1onrRIbwqPvpP8S-Zo7dM10tsF5oQatLl",
@@ -189,13 +193,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Контрольная работа — Сказка «Король-дракон»: профессии и путешествия — № 3 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Сказка «Король-дракон»: профессии и путешествия",
-    "previousTitle": "Контрольная работа № 3"
+    "previousTitle": "Контрольная работа № 3",
+    "relatedIds": [
+      "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-student",
+      "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-key"
+    ]
   },
   {
     "id": "17enlX1s2XNQYGhMbT2UZQHa_b2fjSXhM",
@@ -245,13 +253,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Чтение — Рок-музыка и музыканты — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Рок-музыка и музыканты",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf-student",
+      "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf-key"
+    ]
   },
   {
     "id": "1l9f0UP4ZYGaGlKt54OzpzyYW-0E8uSuC",
@@ -285,13 +297,13 @@ window.CATALOG = [
     "id": "1sYeD0Y8K1I2WBrA4s0Ot-P0FwyyhwhGO",
     "g": 10,
     "w": 13,
-    "title": "Литературное чтение — Научный прогресс и нравственная ответственность — Seréis como dioses — Исходник",
+    "title": "Литературное чтение — Научный прогресс и нравственная ответственность — Seréis como dioses",
     "type": "Литературное чтение",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1sYeD0Y8K1I2WBrA4s0Ot-P0FwyyhwhGO/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Текст и задания для анализа; лексический комментарий предназначен учащимся.",
     "topic": "Научный прогресс и нравственная ответственность",
     "previousTitle": "Seréis como dioses"
   },
@@ -329,13 +341,17 @@ window.CATALOG = [
     "w": 13,
     "title": "Чтение — Бег и отношение к спорту — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Бег и отношение к спорту",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq-student",
+      "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq-key"
+    ]
   },
   {
     "id": "1Dn_WNYXkVV-adPwSi0t1cswU8AbYHwV5",
@@ -439,13 +455,13 @@ window.CATALOG = [
     "id": "1klZPt55zGaFrK-Q_gk7qizIbeKKkR4ui",
     "g": 11,
     "w": 12,
-    "title": "Литературное чтение — Яхты, роскошь и социальный статус — Альфонсо Уссия: о кораблях и яхтах — Исходник",
+    "title": "Литературное чтение — Яхты, роскошь и социальный статус — Альфонсо Уссия: о кораблях и яхтах",
     "type": "Литературное чтение",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1klZPt55zGaFrK-Q_gk7qizIbeKKkR4ui/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Текст, лексическая опора и открытые задания для дискуссии.",
     "topic": "Яхты, роскошь и социальный статус",
     "previousTitle": "Альфонсо Уссия: о кораблях и яхтах"
   },
@@ -469,13 +485,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Устная часть — Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности — ЕГЭ, задания 1–2 — Исходник",
     "type": "Устная часть",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности",
-    "previousTitle": "Устная часть ЕГЭ · задания 1–2"
+    "previousTitle": "Устная часть ЕГЭ · задания 1–2",
+    "relatedIds": [
+      "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv-student",
+      "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv-key"
+    ]
   },
   {
     "id": "1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0",
@@ -483,13 +503,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Контрольная работа — Доколумбова Америка и легенда об Эльдорадо — № 3 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Доколумбова Америка и легенда об Эльдорадо",
-    "previousTitle": "Контрольная работа № 3"
+    "previousTitle": "Контрольная работа № 3",
+    "relatedIds": [
+      "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0-student",
+      "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0-key"
+    ]
   },
   {
     "id": "1B57lfaauTG9ac4tL4_3Uw9Hz0GvwQex0",
@@ -511,13 +535,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Чтение — Безопасность в интернете — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Безопасность в интернете",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb-student",
+      "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb-key"
+    ]
   },
   {
     "id": "1C_iwDw_lfryruVH333PpsBlRN7nZVlf0",
@@ -551,13 +579,13 @@ window.CATALOG = [
     "id": "1QTx15bpiY4cI2G3F0fKr9XyEXoPuyuqf",
     "g": 11,
     "w": 13,
-    "title": "Пресса и дискуссия — Испанский язык, языковая реформа и RAE — Исходник",
+    "title": "Пресса и дискуссия — Испанский язык, языковая реформа и RAE",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1QTx15bpiY4cI2G3F0fKr9XyEXoPuyuqf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Чтение, обсуждение и перевод; открытые задания без готового ключа.",
     "topic": "Испанский язык, языковая реформа и RAE",
     "previousTitle": "Реформа языка"
   },
@@ -567,13 +595,16 @@ window.CATALOG = [
     "w": 13,
     "title": "Письмо — Экономика совместного потребления: совместные поездки — Письмо в формате ЕГЭ — Исходник",
     "type": "Письмо",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/13MmkShzIrN4vvlDphruGxU3QLEP-MG20/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исправлена формулировка письма; подготовлена версия для учеников.",
     "topic": "Экономика совместного потребления: совместные поездки",
-    "previousTitle": "Письмо — требуется проверка формулировки"
+    "previousTitle": "Письмо — требуется проверка формулировки",
+    "relatedIds": [
+      "review-13MmkShzIrN4vvlDphruGxU3QLEP-MG20-student"
+    ]
   },
   {
     "id": "1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U",
@@ -581,13 +612,17 @@ window.CATALOG = [
     "w": 13,
     "title": "Чтение — Библиотека вещей и совместное потребление — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Библиотека вещей и совместное потребление",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U-student",
+      "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U-key"
+    ]
   },
   {
     "id": "1an3SqDv5u7VpAaoHZoLWQlzBdXGIQPbp",
@@ -735,13 +770,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Аудирование — Рождественские распродажи и покупки — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Рождественские распродажи и покупки",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ-student",
+      "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ-key"
+    ]
   },
   {
     "id": "13q-B39MgusNKwPugnVUblhtsGpcQJp_Z",
@@ -763,13 +802,17 @@ window.CATALOG = [
     "w": 13,
     "title": "Аудирование — Образование: курсы арабского языка — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Образование: курсы арабского языка",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx-student",
+      "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx-key"
+    ]
   },
   {
     "id": "1x6zNUJN8Cu7jxtGtpvRVL2TG2Kz65KmP",
@@ -861,13 +904,17 @@ window.CATALOG = [
     "w": 12,
     "title": "Аудирование — Путешествия по Латинской Америке — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Путешествия по Латинской Америке",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-student",
+      "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-key"
+    ]
   },
   {
     "id": "1x-K9M0-tplynLsFqXtBnyIZBQvY3EYI4",
@@ -917,13 +964,17 @@ window.CATALOG = [
     "w": 13,
     "title": "Аудирование — Путешествия по Латинской Америке — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1hO7us5Ch1e_fCIZg3nRWX3eDTqxUW4SD/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Исходный файл: нуждается в проверке или отделении ответов.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Путешествия по Латинской Америке",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-student",
+      "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-key"
+    ]
   },
   {
     "id": "1IUnpLSibYmi7oaJfGrG35erTkWQvrTNy",
@@ -946,14 +997,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Чтение — Поколение Z — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1djfHmNmH0rUJ4B4nbyEZsYiGSA36VAZp/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Поколение Z",
     "originalTitle": "17112026_10_ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-0-student",
+      "split-0-key"
+    ]
   },
   {
     "id": "1W-No-gLXIWMU6czmo_fKoD7Te1PMNYdd",
@@ -1106,14 +1161,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Аудирование — Путешествие по Андалусии и Гибралтару — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1jEQTAYWeVnEBOEjN8w47GEyQtdr1OrLm/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Путешествие по Андалусии и Гибралтару",
     "originalTitle": "01092026 10 КЛАСС АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-12-student",
+      "split-12-key"
+    ]
   },
   {
     "id": "1fw_gjZwgU_Mld_PDKX31sx0Hzck6YE1h",
@@ -1202,14 +1261,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Пресса и дискуссия — Информационная грамотность — Исходник",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Информационная грамотность",
     "originalTitle": "02092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
-    "previousTitle": "Пресса 10 информационная грамотность"
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "relatedIds": [
+      "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70-student",
+      "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70-key"
+    ]
   },
   {
     "id": "1MV4t6NjoU189z1MXnl2zILtKQrUgVheV",
@@ -1234,14 +1297,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Чтение — Поколение Z — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/14ruPe6fq7NFeY5E9iQUvCC3amMf3Fuu6/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Поколение Z",
     "originalTitle": "02092026 10 КЛАСС ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-20-student",
+      "split-20-key"
+    ]
   },
   {
     "id": "1tJG277OLIAqYqQeI66lg4NdBf9MrpCDx",
@@ -1282,14 +1349,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Лексико-грамматический тест — Молодость и общественные взгляды: анархизм — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RgaGPKWD0S36XSVWc5b3AUFUyPOmueoO/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Молодость и общественные взгляды: анархизм",
     "originalTitle": "04092026 10 КЛАСС ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-23-student",
+      "split-23-key"
+    ]
   },
   {
     "id": "1Sgp2Zv2VGnPlA-5W4_S4Y4iLMvgAC_2y",
@@ -1408,14 +1479,14 @@ window.CATALOG = [
     "sourceIndex": 34,
     "g": 10,
     "w": 2,
-    "title": "Литературное чтение — План анализа и написания литературного эссе — Алгоритм написания литературного эссе — Исходник",
+    "title": "Литературное чтение — Литературоведческие термины и выразительные средства — Справочник",
     "type": "Литературное чтение",
-    "role": "archive",
+    "role": "key",
     "format": "PDF",
     "url": "https://drive.google.com/file/d/1gzBW3N8k0P6x2oqBkkobNvVR_Kxg8hyS/view?usp=drivesdk",
     "local": false,
-    "desc": "Текст не извлекается.",
-    "topic": "План анализа и написания литературного эссе",
+    "desc": "Скан справочника литературоведческих терминов и выразительных средств. Не алгоритм сочинения; сохранена ссылка на оригинал.",
+    "topic": "Литературоведческие термины и выразительные средства",
     "originalTitle": "07092026 10 КЛАСС ЛИТЕРАТУРНОЕ ЧТЕНИЕ АЛГОРИТМ НАПИСАНИЯ ЛИТЕРАТУРНОГО ЭССЕ.pdf",
     "previousTitle": "Литературное чтение алгоритм написания литературного эссе"
   },
@@ -1478,7 +1549,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1D8jNqo-J4ve8WJS7IC69_MuamITM7gNN/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "В документе есть ключ к чтению, но также устные задания с неполным объявлением и текстом на русском. Требуется восстановить недостающие материалы.",
     "topic": "Искусство, творчество и деятели культуры",
     "originalTitle": "07092026 10 КЛАСС ЧТЕНИЕ.docx",
     "previousTitle": "Чтение"
@@ -1522,14 +1593,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Аудирование — История чая — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1ssuMQ_cjqYlFiQnB2fHV-3mFG0OxlSLx/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "История чая",
     "originalTitle": "08092026 10 КЛАСС АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-41-student",
+      "split-41-key"
+    ]
   },
   {
     "id": "1xoVCmdu1VamwTJBBzPZVz4vXO1NiffmE",
@@ -1618,14 +1693,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Контрольная работа — Легенда о фонтане молодости — Стартовый контроль — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Легенда о фонтане молодости",
     "originalTitle": "09092026 10 КЛАСС СТАРТОВЫЙ КОНТРОЛЬ.docx",
-    "previousTitle": "Стартовый контроль"
+    "previousTitle": "Стартовый контроль",
+    "relatedIds": [
+      "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh-student",
+      "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh-key"
+    ]
   },
   {
     "id": "1iUCYZCfHiD1moKUp44l3XvkX72zWudrq",
@@ -1698,14 +1777,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Лексико-грамматический тест — История шоколада — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/18vuZrIlgHPDrRSn5KPxGtA6_mPlEVK1h/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "История шоколада",
     "originalTitle": "14092026  10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-52-student",
+      "split-52-key"
+    ]
   },
   {
     "id": "1h5UQXeW6P1r5BN_3utogF5tEKe-f9lj0",
@@ -1794,14 +1877,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Аудирование — Транспорт: автомобиль на сжатом воздухе — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Транспорт: автомобиль на сжатом воздухе",
     "originalTitle": "15092026 10  АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI-student",
+      "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI-key"
+    ]
   },
   {
     "id": "1wVMiuL1SZD0fAWe1Jif3DAxOg1wHNm2D",
@@ -1874,14 +1961,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Чтение — Разные темы: путешествия, повседневность и технологии — АО — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1_ByrqZJyT8-v8TCley7XfUQDNz6Vo9kd/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Разные темы: путешествия, повседневность и технологии",
     "originalTitle": "16092026 10 АО  ЧТЕНИЕ.docx",
-    "previousTitle": "АО чтение"
+    "previousTitle": "АО чтение",
+    "relatedIds": [
+      "split-63-student",
+      "split-63-key"
+    ]
   },
   {
     "id": "12yLY7LI2lB8Bk9b_QgfrKn9CXuTuu1Vl",
@@ -1986,14 +2077,18 @@ window.CATALOG = [
     "w": 4,
     "title": "Чтение — Институт Сервантеса — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RF_ABpfoUzinntoryalgftfHemGDGLJZ/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Институт Сервантеса",
     "originalTitle": "21092026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ-student",
+      "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ-key"
+    ]
   },
   {
     "id": "19qiNv9My0_JKWc_qTs2wfiLk-qbkT_0E",
@@ -2034,14 +2129,18 @@ window.CATALOG = [
     "w": 4,
     "title": "Аудирование — Испанская монархия: вручение ордена Золотого руна — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Испанская монархия: вручение ордена Золотого руна",
     "originalTitle": "22092026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1-student",
+      "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1-key"
+    ]
   },
   {
     "id": "1MmT7nvy2El50Uj2ic2psfEHwVaB1mUY4",
@@ -2098,14 +2197,18 @@ window.CATALOG = [
     "w": 4,
     "title": "Контрольная работа — Легенда о непобедимой любви; жизнь в Париже — № 1 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1sUk15U5tzM_meAfHp71kbgv8uc1rcOad/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный материал: перед выдачей проверить ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Легенда о непобедимой любви; жизнь в Париже",
     "originalTitle": "23092026 10 КР 1.docx",
-    "previousTitle": "Контрольная работа № 1"
+    "previousTitle": "Контрольная работа № 1",
+    "relatedIds": [
+      "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad-student",
+      "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad-key"
+    ]
   },
   {
     "id": "1MVOMd4x9Pj-soApzfOIrMkFR88YWsl3F",
@@ -2258,14 +2361,18 @@ window.CATALOG = [
     "w": 5,
     "title": "Лексико-грамматический тест — Экология: переработка отходов — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1AmMp5vsjqinUjfgWCSV8R28q8LygGlqA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Экология: переработка отходов",
     "originalTitle": "28092026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-87-student",
+      "split-87-key"
+    ]
   },
   {
     "id": "1dFnvyYVCYoFQWgeNy1hRhJ5cCH3wG3YK",
@@ -2342,7 +2449,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1eAFIzpX8rQjXU0kHN8KaGQsU5xyAAL5-/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Задание содержит изображения и ключ с повторяющимся номером 11. Требуется сверить нумерацию и запись.",
     "topic": "Автомобили и экология",
     "originalTitle": "29092026 10 КЛАСС  АУДИРОВАНИЕ.docx",
     "previousTitle": "Аудирование"
@@ -2434,14 +2541,18 @@ window.CATALOG = [
     "w": 5,
     "title": "Чтение — Космонавтика: московский музей — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1PGnDDI7iq36qjToeYB4ekBI7fPGa_0ti/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Космонавтика: московский музей",
     "originalTitle": "30092026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-98-student",
+      "split-98-key"
+    ]
   },
   {
     "id": "1ush9cDvTUCkmWWWWypwNtlinuKTc3Sa9",
@@ -2450,14 +2561,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Лексико-грамматический тест — Терпение: притча о Будде — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1ush9cDvTUCkmWWWWypwNtlinuKTc3Sa9/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Терпение: притча о Будде",
     "originalTitle": "05102026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-99-student",
+      "split-99-key"
+    ]
   },
   {
     "id": "1OPdUI8-2S5KVkDBZL37ghxd-RmSJ_p3t",
@@ -2498,14 +2613,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Аудирование — Мечты и жизненные планы — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1-lQrFhy8pGl5CrHLbP2cMUJ2FDVEOvw8/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Мечты и жизненные планы",
     "originalTitle": "06102026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-103-student",
+      "split-103-key"
+    ]
   },
   {
     "id": "1v5OTZaVWEU00BgkHo35z7wPxx8gWiFSs",
@@ -2562,14 +2681,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Видео — Путь Сантьяго — Исходник",
     "type": "Видео",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1kdAQpuV2f6YLtFL_ATUr4Ckh9dN3Jk-J/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Путь Сантьяго",
     "originalTitle": "07102026 10 ДОПОЛНИТЕЛЬНОЕ ВИДЕО ПУТЬ САНТЬЯГО.docx",
-    "previousTitle": "Дополнительное видео путь сантьяго"
+    "previousTitle": "Дополнительное видео путь сантьяго",
+    "relatedIds": [
+      "split-107-student",
+      "split-107-key"
+    ]
   },
   {
     "id": "17onlF79ey0uY_ndcWwC_1lOrJjASVCxH",
@@ -2592,13 +2715,13 @@ window.CATALOG = [
     "sourceIndex": 109,
     "g": 10,
     "w": 6,
-    "title": "Пресса и дискуссия — Дискуссия о туризме — Исходник",
+    "title": "Пресса и дискуссия — Дискуссия о туризме",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1FUeUtd0IdpDkZNrab_sNEH6uxAze_EyD/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Готовый сценарий дискуссии с инструкциями для участников и жюри.",
     "topic": "Дискуссия о туризме",
     "originalTitle": "07102026 10 ПРЕССА ДЕБАТЫ ТУРИЗМ.docx",
     "previousTitle": "Пресса дебаты туризм"
@@ -2626,14 +2749,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Чтение — Семья и покупки в супермаркете — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Семья и покупки в супермаркете",
     "originalTitle": "07102026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc-student",
+      "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc-key"
+    ]
   },
   {
     "id": "1wYL-x1T1tSXF3Q-1MjouXbXuaP9eebvn",
@@ -2722,7 +2849,7 @@ window.CATALOG = [
     "w": 7,
     "title": "Лексико-грамматический тест — Кино и речевой этикет (tú / usted) — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1yjHA5cktIZEXkG8QhmPy8PL8_yTrOAsD/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
@@ -2802,14 +2929,18 @@ window.CATALOG = [
     "w": 7,
     "title": "Аудирование — Изменения городской улицы и районные магазины — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOC",
     "url": "https://docs.google.com/document/d/18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Текст не извлекается.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Изменения городской улицы и районные магазины",
     "originalTitle": "13102026 10 АУДИРОВАНИЕ.doc",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X-student",
+      "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X-key"
+    ]
   },
   {
     "id": "16xWweLPlWJJlLrvms-WfiuPaXcOvvEmH",
@@ -2982,14 +3113,18 @@ window.CATALOG = [
     "w": 8,
     "title": "Чтение — Хосе де Сан-Мартин и независимость Латинской Америки — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Хосе де Сан-Мартин и независимость Латинской Америки",
     "originalTitle": "19102025 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz-student",
+      "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz-key"
+    ]
   },
   {
     "id": "150BAPAhPM2ApVGdpUGbTjPqX92ZgjzRm",
@@ -3046,14 +3181,18 @@ window.CATALOG = [
     "w": 8,
     "title": "Аудирование — Хобби и увлечения — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11o_p8loI_2kLoeXVl4nUnNkNomlWFac9/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Хобби и увлечения",
     "originalTitle": "20102026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9-student",
+      "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9-key"
+    ]
   },
   {
     "id": "1J_Qq52XPUEDqOY1ewXHYnWvq-fuH-Aov",
@@ -3110,14 +3249,18 @@ window.CATALOG = [
     "w": 8,
     "title": "Контрольная работа — Путешествие по Европе — Проверочный тест 2 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный материал: перед выдачей проверить ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Путешествие по Европе",
     "originalTitle": "21102026 10  ПРОВЕРОЧНЫЙ ТЕСТ 2.docx",
-    "previousTitle": "Проверочный тест 2"
+    "previousTitle": "Проверочный тест 2",
+    "relatedIds": [
+      "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu-student",
+      "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu-key"
+    ]
   },
   {
     "id": "1yGC4bWzJYP2_bZQC7yk7ceH99U_txpjr",
@@ -3204,13 +3347,13 @@ window.CATALOG = [
     "sourceIndex": 151,
     "g": 10,
     "w": 8,
-    "title": "Методика — Культурные коды и межкультурное общение — Разработка 2026 - 2027 — Исходник",
+    "title": "Методика — Культурные коды и межкультурное общение — Разработка 2026 - 2027",
     "type": "Методика",
-    "role": "archive",
+    "role": "key",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/12YbBk1bqYzl1iHpZTniKH5zGt3_fb48N/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Методическая разработка для преподавателя; содержит план уроков и приложения.",
     "topic": "Культурные коды и межкультурное общение",
     "originalTitle": "РАЗРАБОТКА 2026 - 2027.docx",
     "previousTitle": "Разработка 2026 - 2027"
@@ -3254,14 +3397,18 @@ window.CATALOG = [
     "w": 9,
     "title": "Лексико-грамматический тест — Боливия; история о попугае — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1SmlwBPFiSTB0lvtY8fKjzOrbygEmENEF/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Боливия; история о попугае",
     "originalTitle": "02112026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-155-student",
+      "split-155-key"
+    ]
   },
   {
     "id": "1Lu0EFds5O-Z0MtzKRPUuf1LyUnzuMa4L",
@@ -3318,14 +3465,18 @@ window.CATALOG = [
     "w": 9,
     "title": "Аудирование — Рождественские распродажи и покупки — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/160u-Jt6Mn0o2UlTs5GgeXvOwagMQgIgK/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Рождественские распродажи и покупки",
     "originalTitle": "03112026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-159-student",
+      "split-159-key"
+    ]
   },
   {
     "id": "16yDGkwX01m0c3_0jhivhJSPdh80k3q35",
@@ -3466,7 +3617,7 @@ window.CATALOG = [
     "format": "MP3",
     "url": "https://drive.google.com/file/d/1LW0nANFnoa3FAW67jprvG0S0E569iL9j/view?usp=drivesdk",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Аудиозапись без подтверждённой темы. Требуется прослушать и сопоставить с заданием.",
     "topic": "Аудиозапись — тема требует сверки",
     "originalTitle": "18751.mp3",
     "previousTitle": "Аудиозапись"
@@ -3478,14 +3629,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Лексико-грамматический тест — Одежда секонд-хенд и быстрая мода — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1tPk53cwLY_zL-2gOvQLMtyDtbZQLCQOA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Одежда секонд-хенд и быстрая мода",
     "originalTitle": "09112026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-169-student",
+      "split-169-key"
+    ]
   },
   {
     "id": "1ChugKQXzqehq1woEXlVKmYF5A-Po93hd",
@@ -3542,14 +3697,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Аудирование — Покупки и разумное потребление — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1W9a3vu3Fw191TMUNUT8Avt2uppRI9sW5/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Покупки и разумное потребление",
     "originalTitle": "10112026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-173-student",
+      "split-173-key"
+    ]
   },
   {
     "id": "1qoDcXEnNnYOm_ndvnqCTTZzI0e0G6cZN",
@@ -3604,13 +3763,13 @@ window.CATALOG = [
     "sourceIndex": 177,
     "g": 10,
     "w": 10,
-    "title": "Видео — История флага Испании — Исходник",
+    "title": "Видео — История флага Испании",
     "type": "Видео",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1h4D0rj91fc5DpliZ25s65SJJX9AXBE5r/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Проверено визуально: хронологическая схема с пропусками, без ответов. Связано с видео об истории флага.",
     "topic": "История флага Испании",
     "originalTitle": "10112026 10 КЛАСС ОПОЛНИТЕЛЬНОЕ ЗАДАНИЕ К ВИДЕО ФЛАГ ИСПАНИИ.docx",
     "previousTitle": "Ополнительное задание к видео флаг испании"
@@ -3670,14 +3829,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Чтение — Экология и ответственное потребление — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Экология и ответственное потребление",
     "originalTitle": "11112026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx-student",
+      "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx-key"
+    ]
   },
   {
     "id": "1t7IYOB7PXnsHOGA0UorLb6-E2Eh1vu_q",
@@ -3732,14 +3895,14 @@ window.CATALOG = [
     "sourceIndex": 185,
     "g": 10,
     "w": 10,
-    "title": "Литературное чтение — Артуро Перес-Реверте: биография и творчество — Инфографика реверте — Исходник",
-    "type": "Литературное чтение",
-    "role": "archive",
+    "title": "Письмо — Оливковое масло, культура и память — Шаблон эссе (инфографика)",
+    "type": "Письмо",
+    "role": "student",
     "format": "PNG",
     "url": "https://drive.google.com/file/d/1pgDLl6QEWEBbHgxIJmKVUmyU2QaomQEb/view?usp=drivesdk",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
-    "topic": "Артуро Перес-Реверте: биография и творчество",
+    "desc": "Проверено визуально: инфографика-шаблон для эссе об оливковом масле, культуре и памяти. Название исправлено.",
+    "topic": "Оливковое масло, культура и память",
     "originalTitle": "ИНФОГРАФИКА РЕВЕРТЕ.png",
     "previousTitle": "Инфографика реверте"
   },
@@ -3798,14 +3961,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Лексико-грамматический тест — Оперное искусство: Юлия Лежнева — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1HAQsWNIQB_y4FsjuJzzHtLhBd0qRCuOL/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Оперное искусство: Юлия Лежнева",
     "originalTitle": "16112026_10_ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-189-student",
+      "split-189-key"
+    ]
   },
   {
     "id": "1aJc_2akdB1H-cEXe9i8q37ACVRUOT4iH",
@@ -3878,14 +4045,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Чтение — Ответственность и работа в команде — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Ответственность и работа в команде",
     "originalTitle": "17112026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb-student",
+      "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb-key"
+    ]
   },
   {
     "id": "1c738MxRTSLDwlx9qu_MYMxIqU_9njWpw",
@@ -3942,14 +4113,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Аудирование — Аудирование: немецкий язык и мода — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Y2cY7cuszIh2Yh5brjxbONustWs0WVpx/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Аудирование: немецкий язык и мода",
     "originalTitle": "18112026 10 АО ПО АУДИРОВАНИЮ.docx",
-    "previousTitle": "АО по аудированию"
+    "previousTitle": "АО по аудированию",
+    "relatedIds": [
+      "split-198-student",
+      "split-198-key"
+    ]
   },
   {
     "id": "14oRFr6tPrSB98A7Jxn7KqKxnMZoiXCOu",
@@ -3958,14 +4133,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Письмо — Домашние животные и волонтёрство — Письмо в формате ЕГЭ — Исходник",
     "type": "Письмо",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/14oRFr6tPrSB98A7Jxn7KqKxnMZoiXCOu/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Домашние животные и волонтёрство",
     "originalTitle": "18112026 10 ПИСЬМО В ФОРМАТЕ ЕГЭ.docx",
-    "previousTitle": "Письмо в формате ЕГЭ"
+    "previousTitle": "Письмо в формате ЕГЭ",
+    "relatedIds": [
+      "split-199-student",
+      "split-199-key"
+    ]
   },
   {
     "id": "1UtkoeKKzjxWpRfInUVnEb6fLjxUhv2Xd",
@@ -4038,14 +4217,18 @@ window.CATALOG = [
     "w": 13,
     "title": "Лексико-грамматический тест — Здоровый образ жизни и привычки — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1aGoczXhsJ1KDfHzKa6wNcB5pgrlPT5wf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Разделённые версии уже опубликованы. Исходник сохранён.",
     "topic": "Здоровый образ жизни и привычки",
     "originalTitle": "30112026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "10-13-lgt-student",
+      "10-13-lgt-key"
+    ]
   },
   {
     "id": "1JZSSVu5WcBTjTK1V7P9TLL73dKKJgwMh",
@@ -4104,14 +4287,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Лексико-грамматический тест — Спортивные соревнования — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RdDK9hOOw9XoGlPKXou1qpA1_JXUXCj1/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Спортивные соревнования",
     "originalTitle": "07122026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-243-student",
+      "split-243-key"
+    ]
   },
   {
     "id": "16vvOv4YWy4pvuQXececXRqNouMoXeiI9",
@@ -4168,14 +4355,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Аудирование — Профессия: трудоустройство и обучение — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/12JCZIiwhfXGlBWrQkb422oYoHrnyXiwg/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Профессия: трудоустройство и обучение",
     "originalTitle": "08122026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-248-student",
+      "split-248-key"
+    ]
   },
   {
     "id": "1yp6kdFFkg1B7MY6d0edat78J78YwCCbi",
@@ -4216,14 +4407,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Чтение — Спорт, соперничество и дружба — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1O7cLfwxEgp6cK6SU6LP0zHm7mlDnQh7y/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Спорт, соперничество и дружба",
     "originalTitle": "09122026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-251-student",
+      "split-251-key"
+    ]
   },
   {
     "id": "1tYgNrCpSe05EKt43Cv5NdJZGCOETR0B6",
@@ -4376,14 +4571,18 @@ window.CATALOG = [
     "w": 15,
     "title": "Лексико-грамматический тест — Эмоциональный интеллект — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1dICgWTw-Fnl1W47jrzoowITen1WfqK8O/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Эмоциональный интеллект",
     "originalTitle": "14122026 10 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-261-student",
+      "split-261-key"
+    ]
   },
   {
     "id": "1ZRDhniF5KUT5wzmBae99uBDC3JXh_Jxf",
@@ -4470,13 +4669,13 @@ window.CATALOG = [
     "sourceIndex": 268,
     "g": 10,
     "w": 15,
-    "title": "Устная часть — Туризм: размещение, летний отдых и поездки по Испании — ЕГЭ, сравнение изображений — Исходник",
+    "title": "Устная часть — Туризм: размещение, летний отдых и поездки по Испании — ЕГЭ, сравнение изображений",
     "type": "Устная часть",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1yQq5W1uxSiMN4v2rYbUzpzMvP_gwCvkd/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Шесть билетов для устной части с изображениями; готовых ответов нет.",
     "topic": "Туризм: размещение, летний отдых и поездки по Испании",
     "originalTitle": "16112026 10 ЗАЧЕТ ( СРАВНЕНИЕ ИЗОБРАЖЕНИЙ).docx",
     "previousTitle": "Сравнение изображений · ЕГЭ"
@@ -4552,14 +4751,18 @@ window.CATALOG = [
     "w": 15,
     "title": "Аудирование — Саморазвитие и образ жизни — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11Nrgk2flB9KGFlhslWM6vBKbTlDAt0D7/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Саморазвитие и образ жизни",
     "originalTitle": "18112026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-273-student",
+      "split-273-key"
+    ]
   },
   {
     "id": "1o6XJ8OyFtbV7I6Q2WHpZivPR3G7B7IOw",
@@ -4601,14 +4804,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Контрольная работа — Подарки и семейные воспоминания — № 4 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1aA3lpHj852hgLPfPmjjFOEu8nMRKJTCl/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Подарки и семейные воспоминания",
     "originalTitle": "21122026 10 КР 4.docx",
-    "previousTitle": "Контрольная работа № 4"
+    "previousTitle": "Контрольная работа № 4",
+    "relatedIds": [
+      "split-276-student",
+      "split-276-key"
+    ]
   },
   {
     "id": "1fFqNfB15VwQ7SSYvS2CbDAYOw3_bc94x",
@@ -4698,14 +4905,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Аудирование — Подарки, традиции дарения и Новый год — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1u_W5qTkmKEbgKvPqshn4BpT0wuqLkRRp/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Подарки, традиции дарения и Новый год",
     "originalTitle": "22122026 10 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-282-student",
+      "split-282-key"
+    ]
   },
   {
     "id": "1Gt-hAYBmgb1EmwMwvWPbE9XpJ2JzieyK",
@@ -4828,14 +5039,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Чтение — Подарки, традиции дарения и Новый год — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1IRUr3HCSFd58XQOGhr48AiHaQdjlwM2E/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Подарки, традиции дарения и Новый год",
     "originalTitle": "23122026 10 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-290-student",
+      "split-290-key"
+    ]
   },
   {
     "id": "1qRZYcXcj_jxcasOAV_k90m-MFknYYeDs",
@@ -4906,13 +5121,13 @@ window.CATALOG = [
     "sourceIndex": 296,
     "g": 11,
     "w": 0,
-    "title": "Методика — Рефлексия урока — Рефлексия урока на русском и испанском — Исходник",
+    "title": "Методика — Рефлексия урока — Лист на испанском, версия 1",
     "type": "Методика",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1CFL0iVDtX2mLADGX1UbhzXXU0JJ57XbV/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Проверено визуально: лист рефлексии на испанском языке, без заполненных ответов.",
     "topic": "Рефлексия урока",
     "originalTitle": "13102026 РЕФЛЕКСИЯ УРОКА НА РУССКОМ И ИСПАНСКОМ.docx",
     "previousTitle": "Рефлексия урока на русском и испанском"
@@ -4928,7 +5143,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1g96z8yKpnOJdej0tJXYVKaO5w0oRuRcW/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Проверить, является ли это той же версией теста по русским сказкам и Уралу, что уже есть на 11-й неделе.",
     "topic": "Русские народные сказки",
     "originalTitle": "16112026 11 ЛГТ.docx",
     "previousTitle": "Лексико-грамматический тест"
@@ -4972,14 +5187,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Исходник",
     "type": "Олимпиада",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1d3beDg7Wom7j_r3ljYPS3ezKSlX909Ef/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Преодоление трудностей",
     "originalTitle": "16112026 11 ФОРМАТ ОЛИМПИАДЫ.docx",
-    "previousTitle": "Формат олимпиады"
+    "previousTitle": "Формат олимпиады",
+    "relatedIds": [
+      "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-student",
+      "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-key"
+    ]
   },
   {
     "id": "1u1m6gYzkRhRaaKeOk3KhhPcLr7uon3GX",
@@ -4992,7 +5211,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1u1m6gYzkRhRaaKeOk3KhhPcLr7uon3GX/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Материал включает текст песни. Оставлен исходник; для публикации отдельной версии требуется убрать текст песни и указать источник.",
     "topic": "Виктор Хара: биография и творчество",
     "originalTitle": "17112026 11 ДОПОЛНИТЕЛЬНЫЙ МАТЕРИАЛ ПРО ВИКТОРА ХАРРУ .docx",
     "previousTitle": "Дополнительный материал про виктора харру"
@@ -5020,14 +5239,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Чтение — Ответственность и работа в команде — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1H9xABdwPmeCNVwkjTvPE2uJC4sBJ1vvF/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Разделённые версии уже опубликованы. Исходник сохранён.",
     "topic": "Ответственность и работа в команде",
     "originalTitle": "17112026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-491-student",
+      "split-491-key"
+    ]
   },
   {
     "id": "1qiK-DEbhi3E_NMXNwveZJuiPJQgYwhuv",
@@ -5068,14 +5291,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Исходник",
     "type": "Письмо",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1sh8wn5KI9DI96O0IKJx2D1RsnJ_9KMap/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Детские книги и русская литература",
     "originalTitle": "18112026 11 ПИСЬМО.docx",
-    "previousTitle": "Письмо в формате ЕГЭ"
+    "previousTitle": "Письмо в формате ЕГЭ",
+    "relatedIds": [
+      "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-student",
+      "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-key"
+    ]
   },
   {
     "id": "1aLl-vjL7Uzx90uLi5jKWVUusOVZU1Iqi",
@@ -5132,14 +5359,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Аудирование — Аудирование: немецкий язык, диалог и мода — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1z6hzxaNznckyUGfI4RaD1SLPTB1g5J6Z/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Разделённые версии уже опубликованы. Исходник сохранён.",
     "topic": "Аудирование: немецкий язык, диалог и мода",
     "originalTitle": "АУДИРОВАНИЕ_ЕГЭ_ЗАДАНИЯ_1-9_С_КЛЮЧОМ.docx",
-    "previousTitle": "Аудирование ЕГЭ задания 1-9 с ключом"
+    "previousTitle": "Аудирование ЕГЭ задания 1-9 с ключом",
+    "relatedIds": [
+      "split-496-student",
+      "split-496-key"
+    ]
   },
   {
     "id": "1q8VEbYfUdPuBdwJiTkGrrH0fFHmVIkDr",
@@ -5148,27 +5379,31 @@ window.CATALOG = [
     "w": 0,
     "title": "Устная часть — Образование, культура питания, Новый год, ИИ в медицине, рабочие пространства, спорт — Восстановленный 11.11.2026 11 задания для зачета изображение — Исходник",
     "type": "Устная часть",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1q8VEbYfUdPuBdwJiTkGrrH0fFHmVIkDr/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Текст не извлекается.",
+    "desc": "Восстановленная копия не содержит доступного содержимого. Готовые билеты сохранены в основном каталоге.",
     "topic": "Образование, культура питания, Новый год, ИИ в медицине, рабочие пространства, спорт",
     "originalTitle": "Восстановленный 11112026  11 ЗАДАНИЯ ДЛЯ ЗАЧЕТА ИЗОБРАЖЕНИЕ.docx",
-    "previousTitle": "Восстановленный 11112026 11 задания для зачета изображение"
+    "previousTitle": "Восстановленный 11112026 11 задания для зачета изображение",
+    "relatedIds": [
+      "1CMtoR-swfphOdTt9tKhqJBQSxUuLzBjd",
+      "1Z3sxEJtym188wV94ge_e5IbKjqIq35e_"
+    ]
   },
   {
     "id": "12hUF5XVVMLwnVcyFRxLljx7eBzhUxopN",
     "sourceIndex": 313,
     "g": 11,
     "w": 0,
-    "title": "Пресса и дискуссия — Проектное обучение — Исходник",
+    "title": "Пресса и дискуссия — Проектное обучение",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/12hUF5XVVMLwnVcyFRxLljx7eBzhUxopN/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Открытые дискуссионные задания и регламент дебатов.",
     "topic": "Проектное обучение",
     "originalTitle": "ДЕБАТЫ ПРОЕКТЫ.docx",
     "previousTitle": "Дебаты проекты"
@@ -5180,14 +5415,17 @@ window.CATALOG = [
     "w": 0,
     "title": "Методика — Гватемала: музыка, танцы и культура — День языка. 11 класс. гватемала — Исходник",
     "type": "Методика",
-    "role": "archive",
+    "role": "source",
     "format": "PDF",
     "url": "https://drive.google.com/file/d/1OQ56VhOucH0XAGsPAi7uhoq8b47_1Wu4/view?usp=drivesdk",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Гватемала: музыка, танцы и культура",
     "originalTitle": "ДЕНЬ ЯЗЫКА. 11 КЛАСС. ГВАТЕМАЛА.pdf",
-    "previousTitle": "День языка. 11 класс. гватемала"
+    "previousTitle": "День языка. 11 класс. гватемала",
+    "relatedIds": [
+      "1e92XmIoV12vl3_f31Q8kzYuW_bgwlkGZ"
+    ]
   },
   {
     "id": "1w65vQXBhtKhmBBlot8zrWwLVmL690Kf_",
@@ -5250,7 +5488,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1wtpSpuc_YBDUfODx9TDQALaAqgtd2iUu/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Черновик или заготовка: требуется проверка перед выдачей.",
+    "desc": "Черновые сведения о научных и медицинских событиях требуют проверки фактов и дат.",
     "topic": "Наука, медицина и общество: заготовки для прессы",
     "originalTitle": "заготовки для прессы.docx",
     "previousTitle": "Заготовки для прессы"
@@ -5390,14 +5628,17 @@ window.CATALOG = [
     "w": 0,
     "title": "Пресса и дискуссия — Начало учебного года — Исходник",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1bSLyX2oJ-__Ts1jDpOUF-9KiMzAxe1mA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Начало учебного года",
     "originalTitle": "Пресса начало учебного года.docx",
-    "previousTitle": "Пресса начало учебного года"
+    "previousTitle": "Пресса начало учебного года",
+    "relatedIds": [
+      "15xQcDN8q5qInNuWyaMphbGcQ2rrmXq-v"
+    ]
   },
   {
     "id": "1iRKZrY0Bnm_VTLokUljTuZo9vJTMjmBW",
@@ -5406,14 +5647,17 @@ window.CATALOG = [
     "w": 0,
     "title": "Методика — Культурные коды и межкультурное общение — Разработка 2026 - 2027 — Исходник",
     "type": "Методика",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1iRKZrY0Bnm_VTLokUljTuZo9vJTMjmBW/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Культурные коды и межкультурное общение",
     "originalTitle": "РАЗРАБОТКА 2026 - 2027.docx",
-    "previousTitle": "Разработка 2026 - 2027"
+    "previousTitle": "Разработка 2026 - 2027",
+    "relatedIds": [
+      "1A42C5RkBWFyA2gCLUagh3iwNam9z103H"
+    ]
   },
   {
     "id": "1tVn6VPGBlr-LCErVctWGLq8HthWeA6RW",
@@ -5452,13 +5696,13 @@ window.CATALOG = [
     "sourceIndex": 331,
     "g": 11,
     "w": 0,
-    "title": "Методика — Рефлексия урока — Рефлексия — Исходник",
+    "title": "Методика — Рефлексия урока — Лист на испанском, версия 2",
     "type": "Методика",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/16c1Au9sWbl7FIPmcxXmLMOZDK1ZRdDYl/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Проверено визуально: лист рефлексии на испанском языке, без заполненных ответов.",
     "topic": "Рефлексия урока",
     "originalTitle": "РЕФЛЕКСИЯ.docx",
     "previousTitle": "Рефлексия"
@@ -5582,14 +5826,18 @@ window.CATALOG = [
     "w": 0,
     "title": "Пресса и дискуссия — Суеверия в испаноязычном мире — Исходник",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1IBBAlmuqCfNlXbIKreIENPeQYwbn90p0/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Повторная версия. Основной материал уже есть в каталоге.",
     "topic": "Суеверия в испаноязычном мире",
     "originalTitle": "Las supersticiones en el mundo hispanohablante.docx",
-    "previousTitle": "Las supersticiones en el mundo hispanohablante"
+    "previousTitle": "Las supersticiones en el mundo hispanohablante",
+    "relatedIds": [
+      "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-student",
+      "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-key"
+    ]
   },
   {
     "id": "1nSQC5PMcGIQrNbOBkmdl_5ZhCiq2T9nY",
@@ -5662,14 +5910,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Чтение — Разные темы: космос, путешествия и культура — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Разные темы: космос, путешествия и культура",
     "originalTitle": "02092026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf-student",
+      "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf-key"
+    ]
   },
   {
     "id": "15jqSc3ZIz55ITHuz2OW7XUDkq29qH8AU",
@@ -5678,14 +5930,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Аудирование — Спортивные увлечения — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/15jqSc3ZIz55ITHuz2OW7XUDkq29qH8AU/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Спортивные увлечения",
     "originalTitle": "02092026 АУДИРОВАНИЕ 11 КЛАСС.docx",
-    "previousTitle": "Аудирование 11 класс"
+    "previousTitle": "Аудирование 11 класс",
+    "relatedIds": [
+      "split-348-student",
+      "split-348-key"
+    ]
   },
   {
     "id": "145xJuymnapDwqxrKhTXtLy8cHNRqaRQc",
@@ -5742,14 +5998,18 @@ window.CATALOG = [
     "w": 1,
     "title": "Лексико-грамматический тест — Оперное искусство: Юлия Лежнева — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1UL9-BW3SpVyNoOpJ_DK-e5kYa-TaBRTA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Оперное искусство: Юлия Лежнева",
     "originalTitle": "04092026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-352-student",
+      "split-352-key"
+    ]
   },
   {
     "id": "1HfeuXX04UU-aiBjaZnH0lkZu8T3HmFyl",
@@ -5884,13 +6144,13 @@ window.CATALOG = [
     "sourceIndex": 362,
     "g": 11,
     "w": 2,
-    "title": "Литературное чтение — Франсиско Умбраль: биография и интервью — Интервью ф.умбраль — Исходник",
+    "title": "Литературное чтение — Франсиско Умбраль: биография и интервью — Интервью ф.умбраль",
     "type": "Литературное чтение",
-    "role": "archive",
+    "role": "student",
     "format": "DOC",
     "url": "https://docs.google.com/document/d/15Z2CVEV6vtOlMdzvNB3cizdyr39hU99q/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Материал для литературного чтения: интервью. Без отдельного теста.",
     "topic": "Франсиско Умбраль: биография и интервью",
     "originalTitle": "01092025 11 ИНТЕРВЬЮ Ф.УМБРАЛЬ.doc",
     "previousTitle": "Интервью ф.умбраль"
@@ -5900,13 +6160,13 @@ window.CATALOG = [
     "sourceIndex": 363,
     "g": 11,
     "w": 2,
-    "title": "Литературное чтение — Франсиско Умбраль: биография и интервью — Биография ф.умбраль — Исходник",
+    "title": "Литературное чтение — Франсиско Умбраль: биография и интервью — Биография ф.умбраль",
     "type": "Литературное чтение",
-    "role": "archive",
+    "role": "student",
     "format": "DOC",
     "url": "https://docs.google.com/document/d/1hCr39sXRiSvdr79Q3kKqBx677bqFE7-S/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Справочный биографический материал для чтения.",
     "topic": "Франсиско Умбраль: биография и интервью",
     "originalTitle": "01092025 11БИОГРАФИЯ Ф.УМБРАЛЬ.doc",
     "previousTitle": "Биография ф.умбраль"
@@ -6030,14 +6290,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Чтение — Живопись: Франсиско Гойя — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Живопись: Франсиско Гойя",
     "originalTitle": "07092026 11 КЛАСС ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da-student",
+      "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da-key"
+    ]
   },
   {
     "id": "1mpaDa22ZI5neXXssIaMLP2Xu8lj0iPrc",
@@ -6094,14 +6358,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Пресса и дискуссия — Информационная грамотность — Исходник",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Информационная грамотность",
     "originalTitle": "08092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
-    "previousTitle": "Пресса 10 информационная грамотность"
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "relatedIds": [
+      "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo-student",
+      "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo-key"
+    ]
   },
   {
     "id": "1gMttSBNg6tASVtk0uLE-yuyZIeG4-TJt",
@@ -6110,14 +6378,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Аудирование — Общественное здоровье: здоровье детей — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1gMttSBNg6tASVtk0uLE-yuyZIeG4-TJt/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Общественное здоровье: здоровье детей",
     "originalTitle": "08092026 11 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-376-student",
+      "split-376-key"
+    ]
   },
   {
     "id": "1AVj6w-s992r01OL5DY2mLck-XQ59mwE3",
@@ -6158,14 +6430,18 @@ window.CATALOG = [
     "w": 2,
     "title": "Контрольная работа — Входная диагностика: грамматика и лексика — Входная диагностика — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный материал: перед выдачей проверить ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Входная диагностика: грамматика и лексика",
     "originalTitle": "09092026 11 КЛАСС ВХОДНАЯ ДИАГНОСТИКА.docx",
-    "previousTitle": "Входная диагностика"
+    "previousTitle": "Входная диагностика",
+    "relatedIds": [
+      "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv-student",
+      "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv-key"
+    ]
   },
   {
     "id": "1nikElWVl4ZgxQNXNPYiBPB7l4ZBvvY0t",
@@ -6254,14 +6530,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Лексико-грамматический тест — Достоинство и путешествия — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1EgGQ_xwEp_k2v6KkIamhuWWMndH3qkF_/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Достоинство и путешествия",
     "originalTitle": "14092026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-385-student",
+      "split-385-key"
+    ]
   },
   {
     "id": "1mWTMMtQe7J2eI4SiyKBTFAN7TYwqplnL",
@@ -6286,14 +6566,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Аудирование — Дружба и поддержка — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1D8adcGuT6Qg8SGBzkrwrdRcZupiHTdpE/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Дружба и поддержка",
     "originalTitle": "15092026 11 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-387-student",
+      "split-387-key"
+    ]
   },
   {
     "id": "1WmcS4xb6t2O0cqtSZL0nFifZsAi28q46",
@@ -6366,14 +6650,18 @@ window.CATALOG = [
     "w": 3,
     "title": "Чтение — История Мадридского метро — АО — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "История Мадридского метро",
     "originalTitle": "16092026 11 АО ЧТЕНИЕ.docx",
-    "previousTitle": "АО чтение"
+    "previousTitle": "АО чтение",
+    "relatedIds": [
+      "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2-student",
+      "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2-key"
+    ]
   },
   {
     "id": "1B4ELzphdSnGDIpqSKJPcUVnqwSdcKStY",
@@ -6412,13 +6700,13 @@ window.CATALOG = [
     "sourceIndex": 395,
     "g": 11,
     "w": 3,
-    "title": "Пресса и дискуссия — Дискуссия: космические исследования — Исходник",
+    "title": "Пресса и дискуссия — Дискуссия: космические исследования",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Vd0fFYtIuI157Smj6QkeO3JLmJJe9JXJ/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Сценарий дискуссии для учеников и жюри; закрытых заданий нет.",
     "topic": "Дискуссия: космические исследования",
     "originalTitle": "18092026 11 КЛАСС ДЕБАТЫ ИССЛЕДОВАНИЕ КОСМОСА.docx",
     "previousTitle": "Дебаты исследование космоса"
@@ -6478,14 +6766,18 @@ window.CATALOG = [
     "w": 4,
     "title": "Чтение — География: Камчатка — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "География: Камчатка",
     "originalTitle": "21092026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m-student",
+      "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m-key"
+    ]
   },
   {
     "id": "1LUKCJCSAQEfZlQMt79g_jvEuskfF5zLf",
@@ -6510,27 +6802,31 @@ window.CATALOG = [
     "w": 4,
     "title": "Аудирование — Спортивные увлечения — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1CX9jjMq7XpxH-kHY2FSWl0R56-1dnQXB/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Спортивные увлечения",
     "originalTitle": "22092026 11 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-402-student",
+      "split-402-key"
+    ]
   },
   {
     "id": "15xQcDN8q5qInNuWyaMphbGcQ2rrmXq-v",
     "sourceIndex": 403,
     "g": 11,
     "w": 4,
-    "title": "Пресса и дискуссия — Начало учебного года — Исходник",
+    "title": "Пресса и дискуссия — Начало учебного года",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/15xQcDN8q5qInNuWyaMphbGcQ2rrmXq-v/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Текст, лексика и открытые задания для обсуждения.",
     "topic": "Начало учебного года",
     "originalTitle": "22092026 11 ПРЕССА НАЧАЛО УЧЕБНОГО ГОДА В ИСПАНИИ.docx",
     "previousTitle": "Пресса начало учебного года в испании"
@@ -6542,14 +6838,18 @@ window.CATALOG = [
     "w": 4,
     "title": "Контрольная работа — Многоязычие и архитектура будущего — № 1 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1tebuETO0JcM2_w-AYDB6McnkptuzkSaP/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Многоязычие и архитектура будущего",
     "originalTitle": "23092026 11 КР 1.docx",
-    "previousTitle": "Контрольная работа № 1"
+    "previousTitle": "Контрольная работа № 1",
+    "relatedIds": [
+      "split-404-student",
+      "split-404-key"
+    ]
   },
   {
     "id": "1QY7uGiMKDZPJiUhtAn6PT6IF451JW1zS",
@@ -6604,14 +6904,14 @@ window.CATALOG = [
     "sourceIndex": 408,
     "g": 11,
     "w": 4,
-    "title": "Дополнительное задание — География Испании: карта — R-map-es — Исходник",
+    "title": "Дополнительное задание — География: автономные сообщества Испании — Карта",
     "type": "Дополнительное задание",
-    "role": "archive",
+    "role": "student",
     "format": "GIF",
     "url": "https://drive.google.com/file/d/1LO98JwF1wyujqKcnhRbEpHngCwKkIgPb/view?usp=drivesdk",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
-    "topic": "География Испании: карта",
+    "desc": "Проверено визуально: карта автономных сообществ Испании с подписями.",
+    "topic": "География: автономные сообщества Испании",
     "originalTitle": "r-map-es.gif",
     "previousTitle": "R-map-es"
   },
@@ -6686,14 +6986,18 @@ window.CATALOG = [
     "w": 5,
     "title": "Лексико-грамматический тест — Градостроительство: район ЗИЛ в Москве — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Градостроительство: район ЗИЛ в Москве",
     "originalTitle": "28092026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ-student",
+      "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ-key"
+    ]
   },
   {
     "id": "1PNeNuMzcGGZ8N2Eebqe6qba9bC3Cy_vF",
@@ -6718,14 +7022,18 @@ window.CATALOG = [
     "w": 5,
     "title": "Аудирование — Саморазвитие и образ жизни — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1qExjtz1hQIDTG6H02glyaEAOMl1NbtID/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Саморазвитие и образ жизни",
     "originalTitle": "29092026 11 КЛАСС АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID-student",
+      "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID-key"
+    ]
   },
   {
     "id": "1KqZhJ1NY0cwZIyoszIRdJXYJVhPs3pRU",
@@ -6786,7 +7094,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RGh3SDjtcoq5Iq1BrN5XWk0aEoSC3LMX/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "В задании о Саламанке отсутствует пропуск F, ключ к пропуску B не согласуется с текстом. Также нет фотографий для устной части. Необходимо восстановить исходное задание и сверить ключ.",
     "topic": "Легенды Аргентины: Саламанка",
     "originalTitle": "30092026 11 КЛАСС ЧТЕНИЕ.docx",
     "previousTitle": "Чтение"
@@ -6796,13 +7104,13 @@ window.CATALOG = [
     "sourceIndex": 420,
     "g": 11,
     "w": 5,
-    "title": "Методика — Творческий конкурс: Фидель Кастро — Положение о творческом конкурсе фидель кастро (1) — Исходник",
+    "title": "Методика — Творческий конкурс: Фидель Кастро — Положение о творческом конкурсе фидель кастро (1)",
     "type": "Методика",
-    "role": "archive",
+    "role": "key",
     "format": "DOC",
     "url": "https://docs.google.com/document/d/1ky-EILERi_ismmegLRbVBOsnM4KXcL9O/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Тема или содержание требуют ручной проверки.",
+    "desc": "Положение о творческом конкурсе; организационный материал, не ученический тест.",
     "topic": "Творческий конкурс: Фидель Кастро",
     "originalTitle": "Положение о творческом конкурсе _Фидель Кастро (1).doc",
     "previousTitle": "Положение о творческом конкурсе фидель кастро (1)"
@@ -6814,14 +7122,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Лексико-грамматический тест — Древнегреческий миф об Арахне — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RC9ECfwJWQBdMKjYRGm-vlu7faXAqJsi/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Древнегреческий миф об Арахне",
     "originalTitle": "05102026 11 КЛАСС ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-421-student",
+      "split-421-key"
+    ]
   },
   {
     "id": "1T7aQ7PmJ3Gf2NbBHkMWRIHNO4_-uVpf_",
@@ -6878,14 +7190,18 @@ window.CATALOG = [
     "w": 6,
     "title": "Аудирование — Искусство и его восприятие — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1zc8KnAgGMm7WlsvxaBmjrgPROneBVciD/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Искусство и его восприятие",
     "originalTitle": "06102026 11 КЛАСС АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-425-student",
+      "split-425-key"
+    ]
   },
   {
     "id": "1Z_tOelOW_cYtvo7cdQXp85_qX0zJ-DEg",
@@ -6930,7 +7246,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1NsVqSrakkMC3xFk--zmEtIebvM5u8Wpq/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Материал содержит опубликованную статью и видео; необходимо отделить задания и ключ к порядку фраз, не копируя статью.",
     "topic": "Англицизмы в испанском языке",
     "originalTitle": "06102026 11 ПРЕССА АНГЛИЦИЗМЫ.docx",
     "previousTitle": "Пресса англицизмы"
@@ -6994,7 +7310,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Zg80MjMmu5i-v4uD28zoeF2sHx35-PBf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Материал содержит полный литературный рассказ; требуется отделить вопросы и ключ без перепубликации текста произведения.",
     "topic": "Марио Бенедетти: притча о муравье",
     "originalTitle": "07102026 11 КЛАСС ЧТЕНИЕ.docx",
     "previousTitle": "Чтение"
@@ -7038,14 +7354,18 @@ window.CATALOG = [
     "w": 7,
     "title": "Лексико-грамматический тест — Притчи о животных — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/15QwRXQugF2dFXThnVvphej4bPypjQr7O/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Притчи о животных",
     "originalTitle": "12102026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O-student",
+      "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O-key"
+    ]
   },
   {
     "id": "17nXYOdh8_sxZRq0EMLQj_NxKti-hulTk",
@@ -7102,14 +7422,18 @@ window.CATALOG = [
     "w": 7,
     "title": "Аудирование — Досуг: праздник и аттракционы — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1_rD-lx0Wot-Ml7e5-XxO9u420YdLbF_1/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Досуг: праздник и аттракционы",
     "originalTitle": "13102026 11 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-439-student",
+      "split-439-key"
+    ]
   },
   {
     "id": "1AXgt2VOQ9E1GX6C76iBHNeU-grDgdYG2",
@@ -7230,14 +7554,18 @@ window.CATALOG = [
     "w": 8,
     "title": "Чтение — Значение иностранных языков — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1GYj5jWKkio6d3Xz01crPoubkW-OTabfm/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Значение иностранных языков",
     "originalTitle": "19102026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm-student",
+      "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm-key"
+    ]
   },
   {
     "id": "1Wi2cfr2rTo5NElm1O4PmewPY7hUNSY5g",
@@ -7278,27 +7606,31 @@ window.CATALOG = [
     "w": 8,
     "title": "Аудирование — Дружба и поведение акул — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Дружба и поведение акул",
     "originalTitle": "20102026 11 АУДИРОВАНИЕ .docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM-student",
+      "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM-key"
+    ]
   },
   {
     "id": "1A42C5RkBWFyA2gCLUagh3iwNam9z103H",
     "sourceIndex": 452,
     "g": 11,
     "w": 8,
-    "title": "Методика — Культурные коды и межкультурное общение — Разработка 2026 - 2027 (1) — Исходник",
+    "title": "Методика — Культурные коды и межкультурное общение — Разработка 2026 - 2027 (1)",
     "type": "Методика",
-    "role": "archive",
+    "role": "key",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1A42C5RkBWFyA2gCLUagh3iwNam9z103H/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Методическая разработка для преподавателя; содержит план уроков и приложения.",
     "topic": "Культурные коды и межкультурное общение",
     "originalTitle": "20102026 11 РАЗРАБОТКА 2026 - 2027 (1).docx",
     "previousTitle": "Разработка 2026 - 2027 (1)"
@@ -7362,7 +7694,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1H_fkURWx-291lmM-5TBJL7bac09wNTaA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный материал: перед выдачей проверить ключи.",
+    "desc": "В исходнике 18 заданий и список ответов на 36 позиций. Требуется подтвердить варианты и нумерацию ключей.",
     "topic": "Сновидения и юмористические истории",
     "originalTitle": "21102026 11 ПРОВЕРОЧНЫЙ ТЕСТ 2.docx",
     "previousTitle": "Проверочный тест 2"
@@ -7420,13 +7752,13 @@ window.CATALOG = [
     "sourceIndex": 460,
     "g": 11,
     "w": 8,
-    "title": "Дополнительное задание — Критический анализ рекламных приёмов — Новый документ 1 — Исходник",
+    "title": "Дополнительное задание — Критический анализ рекламных приёмов — Новый документ 1",
     "type": "Дополнительное задание",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11EPb599-JDG4lKx2uDuLLdey5ECSwXdc/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Черновик или заготовка: требуется проверка перед выдачей.",
+    "desc": "Задание для критического анализа рекламы; ответы не заполнены.",
     "topic": "Критический анализ рекламных приёмов",
     "originalTitle": "Новый документ 1.docx",
     "previousTitle": "Новый документ 1"
@@ -7470,14 +7802,18 @@ window.CATALOG = [
     "w": 9,
     "title": "Лексико-грамматический тест — Притча о лягушках — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1KLLubtaQpmaYmIBbq6ZZjGZAb64H1Mmi/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Притча о лягушках",
     "originalTitle": "02112026_11_ЛГТ_.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-463-student",
+      "split-463-key"
+    ]
   },
   {
     "id": "1tXy0X5ITemduwuVqTc8RIPlUR_MoOs32",
@@ -7518,14 +7854,18 @@ window.CATALOG = [
     "w": 9,
     "title": "Аудирование — Бытовые проблемы и помощь друзей — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Бытовые проблемы и помощь друзей",
     "originalTitle": "03112026  11 АУДИРОВАНИЕ .docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX-student",
+      "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX-key"
+    ]
   },
   {
     "id": "1uAIJ7n2M2ZxzALinI_2mYqIZHpzeuNgJ",
@@ -7630,14 +7970,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Лексико-грамматический тест — Перу; семейная история — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Перу; семейная история",
     "originalTitle": "09112026 11 КЛАСС ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY-student",
+      "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY-key"
+    ]
   },
   {
     "id": "1ZJCUXqxL7LMlkU1Oz9liQiOPo3t51TLu",
@@ -7694,14 +8038,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Аудирование — Левши и работа мозга — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1lbPl3wBX5cP0KetSM93Tf9rz3-eLzbP6/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Левши и работа мозга",
     "originalTitle": "10112026 11 КЛАСС АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-477-student",
+      "split-477-key"
+    ]
   },
   {
     "id": "1iYIl7EmJpYbNmlO1R-CyvT7xrtvzrwt1",
@@ -7742,14 +8090,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Пресса и дискуссия — Суеверия в испаноязычном мире — Исходник",
     "type": "Пресса и дискуссия",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Суеверия в испаноязычном мире",
     "originalTitle": "10112026 11 КЛАСС ПРЕССА СУЕВЕРИЯ.docx",
-    "previousTitle": "Пресса суеверия"
+    "previousTitle": "Пресса суеверия",
+    "relatedIds": [
+      "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-student",
+      "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-key"
+    ]
   },
   {
     "id": "1JC98o3eShQ-mdysT6XvLwKUgznRxQoEH",
@@ -7774,14 +8126,18 @@ window.CATALOG = [
     "w": 10,
     "title": "Чтение — Доверие и осторожность — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1RASKr6fgOINAH_zc60iqsRUvsNibpkjN/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Доверие и осторожность",
     "originalTitle": "11112026 11 КЛАСС ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN-student",
+      "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN-key"
+    ]
   },
   {
     "id": "1VG_lwYEXhVliLYYbYIMOjGSx7ACV59bK",
@@ -7822,14 +8178,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Лексико-грамматический тест — Русские народные сказки; Уральские горы — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1gmOrS8PdhS4Ndg9dT5m1-yMubA1ZZxe5/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Русские народные сказки; Уральские горы",
     "originalTitle": "16112026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-485-student",
+      "split-485-key"
+    ]
   },
   {
     "id": "1kkzfvsjrg1ktvTK1xJMauN7GX3y3gm56",
@@ -7870,14 +8230,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Исходник",
     "type": "Олимпиада",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Преодоление трудностей",
     "originalTitle": "16112026 11 ФОРМАТ ОЛИМПИАДЫ.docx",
-    "previousTitle": "Формат олимпиады"
+    "previousTitle": "Формат олимпиады",
+    "relatedIds": [
+      "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-student",
+      "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-key"
+    ]
   },
   {
     "id": "1mwE3uwY4ME8MOVdRDRhobvjGxQMBr2DW",
@@ -7890,7 +8254,7 @@ window.CATALOG = [
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1mwE3uwY4ME8MOVdRDRhobvjGxQMBr2DW/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Материал включает текст песни. Оставлен исходник; для публикации отдельной версии требуется убрать текст песни и указать источник.",
     "topic": "Виктор Хара: биография и творчество",
     "originalTitle": "17112026 11 ДОПОЛНИТЕЛЬНЫЙ МАТЕРИАЛ ПРО ВИКТОРА ХАРРУ .docx",
     "previousTitle": "Дополнительный материал про виктора харру"
@@ -7918,14 +8282,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Чтение — Ответственность и работа в команде — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/13nI-Q6Usn7Wxmy054j5idMrl7aUup8Jf/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Ответственность и работа в команде",
     "originalTitle": "17112026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-491-student",
+      "split-491-key"
+    ]
   },
   {
     "id": "1oEfpc0X2C_GvKoUGfF0G16DxCzDSn-c6",
@@ -7966,14 +8334,18 @@ window.CATALOG = [
     "w": 11,
     "title": "Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Исходник",
     "type": "Письмо",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Детские книги и русская литература",
     "originalTitle": "18112026 11 ПИСЬМО.docx",
-    "previousTitle": "Письмо в формате ЕГЭ"
+    "previousTitle": "Письмо в формате ЕГЭ",
+    "relatedIds": [
+      "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-student",
+      "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-key"
+    ]
   },
   {
     "id": "1Nl3LwVlpbVqik13kvdOQ9xSuOW7I2sjL",
@@ -7998,27 +8370,31 @@ window.CATALOG = [
     "w": 11,
     "title": "Аудирование — Аудирование: немецкий язык, диалог и мода — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/15D6iwUBfTHPM1R22uiCt-LjwNE2eNgTn/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Аудирование: немецкий язык, диалог и мода",
     "originalTitle": "АУДИРОВАНИЕ_ЕГЭ_ЗАДАНИЯ_1-9_С_КЛЮЧОМ.docx",
-    "previousTitle": "Аудирование ЕГЭ задания 1-9 с ключом"
+    "previousTitle": "Аудирование ЕГЭ задания 1-9 с ключом",
+    "relatedIds": [
+      "split-496-student",
+      "split-496-key"
+    ]
   },
   {
     "id": "1e92XmIoV12vl3_f31Q8kzYuW_bgwlkGZ",
     "sourceIndex": 497,
     "g": 11,
     "w": 11,
-    "title": "Методика — Гватемала: музыка, танцы и культура — День языка. 11 класс. гватемала — Исходник",
+    "title": "Методика — Гватемала: музыка, танцы и культура — День языка. 11 класс. гватемала",
     "type": "Методика",
-    "role": "archive",
+    "role": "key",
     "format": "PDF",
     "url": "https://drive.google.com/file/d/1e92XmIoV12vl3_f31Q8kzYuW_bgwlkGZ/view?usp=drivesdk",
     "local": false,
-    "desc": "Возможны ответы или транскрипция в том же документе.",
+    "desc": "Положение и критерии конкурса ораторского искусства «Descubriendo Guatemala». В исходнике указан срок и контакт организатора.",
     "topic": "Гватемала: музыка, танцы и культура",
     "originalTitle": "ДЕНЬ ЯЗЫКА. 11 КЛАСС. ГВАТЕМАЛА.pdf",
     "previousTitle": "День языка. 11 класс. гватемала"
@@ -8060,13 +8436,13 @@ window.CATALOG = [
     "sourceIndex": 510,
     "g": 11,
     "w": 12,
-    "title": "Видео — Критический анализ рекламы лекарственных средств — Исходник",
+    "title": "Видео — Критический анализ рекламы лекарственных средств",
     "type": "Видео",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/15vgPBpY1p_gJG1c8gLF97L0xOIkIPPGT/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Медиа-задание: требуется проверка перед выдачей.",
+    "desc": "Открытые вопросы для анализа видеорекламы; связанная запись пока не найдена.",
     "topic": "Критический анализ рекламы лекарственных средств",
     "originalTitle": "27112026 11 ВИДЕО ЗАДАНИЕ МЕДИКАМЕТЫ .docx",
     "previousTitle": "Видео задание медикаметы"
@@ -8078,14 +8454,18 @@ window.CATALOG = [
     "w": 13,
     "title": "Лексико-грамматический тест — Экономика совместного потребления — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/16Sm44W4Y2qvehC3CZAqyCxV5q4jtXOL7/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Контрольный формат: перед выдачей требуется сверить и отделить возможные ключи.",
+    "desc": "Разделённые версии уже опубликованы. Исходник сохранён.",
     "topic": "Экономика совместного потребления",
     "originalTitle": "30112026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "11-13-lgt-student",
+      "11-13-lgt-key"
+    ]
   },
   {
     "id": "1B4nt_NLLibVlBYK_9ibUlZRn8KXaHfBm",
@@ -8176,14 +8556,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Лексико-грамматический тест — Академическая честность: плагиат — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1Jvx2y-t4oJv1NYcZx-iPVP3hHdcEt2Jw/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Академическая честность: плагиат",
     "originalTitle": "07122026 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-530-student",
+      "split-530-key"
+    ]
   },
   {
     "id": "1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb",
@@ -8192,14 +8576,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Аудирование — Профессии и профессиональный выбор — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Исходный документ сохранён. Подготовлены отдельные задания и ключи.",
     "topic": "Профессии и профессиональный выбор",
     "originalTitle": "08122026 11  АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb-student",
+      "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb-key"
+    ]
   },
   {
     "id": "1u-MRHXhvCe5WQIdwNAbvtSeNattLGNqK",
@@ -8272,14 +8660,18 @@ window.CATALOG = [
     "w": 14,
     "title": "Чтение — Академическая честность и конкурс — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/12i-dOXG18nQjGMeseA2kLzFhDwVog_s_/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Академическая честность и конкурс",
     "originalTitle": "08122026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-536-student",
+      "split-536-key"
+    ]
   },
   {
     "id": "1jS-gwH_-vBiUN5cfUArEiWZLp-c-8uos",
@@ -8352,14 +8744,18 @@ window.CATALOG = [
     "w": 15,
     "title": "Лексико-грамматический тест — Живопись: посещение музея Прадо — Исходник",
     "type": "Лексико-грамматический тест",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1M55NlPcJy3NSp4yeyFaf5_OPK-33EqtU/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Живопись: посещение музея Прадо",
     "originalTitle": "14112026 11 ЛГТ.docx",
-    "previousTitle": "Лексико-грамматический тест"
+    "previousTitle": "Лексико-грамматический тест",
+    "relatedIds": [
+      "split-541-student",
+      "split-541-key"
+    ]
   },
   {
     "id": "1_WBAa6wKf8vKqyohUFT9XHlm2fBZiNHI",
@@ -8414,13 +8810,13 @@ window.CATALOG = [
     "sourceIndex": 546,
     "g": 11,
     "w": 15,
-    "title": "Устная часть — Образование, культура питания, Новый год, ИИ в медицине, рабочие пространства, спорт — Зачет ( картинки) — Исходник",
+    "title": "Устная часть — Образование, культура питания, Новый год, ИИ в медицине, рабочие пространства, спорт — Зачет ( картинки)",
     "type": "Устная часть",
-    "role": "archive",
+    "role": "student",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1CsZistgnl8vKFTiE8fO79lLpgf2EvKdq/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
-    "desc": "Возможны ответы в том же документе.",
+    "desc": "Шесть билетов для устной части с изображениями; готовых ответов нет.",
     "topic": "Образование, культура питания, Новый год, ИИ в медицине, рабочие пространства, спорт",
     "originalTitle": "16112026 11 ЗАЧЕТ ( КАРТИНКИ).docx",
     "previousTitle": "Зачет ( картинки)"
@@ -8464,14 +8860,18 @@ window.CATALOG = [
     "w": 15,
     "title": "Чтение — Эмпатия и работа в команде — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1np6DO6CZ-mKSUBkBbZzK4tECAzmGlkr8/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Эмпатия и работа в команде",
     "originalTitle": "18112026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-549-student",
+      "split-549-key"
+    ]
   },
   {
     "id": "11PH5M1cbTtWsZ0DBH6_qcLr73gP2OBjQ",
@@ -8480,14 +8880,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Контрольная работа — Рождественские традиции и реклама — № 4 — Исходник",
     "type": "Контрольная работа",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11PH5M1cbTtWsZ0DBH6_qcLr73gP2OBjQ/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Рождественские традиции и реклама",
     "originalTitle": "21122026 11 КР 4.docx",
-    "previousTitle": "Контрольная работа № 4"
+    "previousTitle": "Контрольная работа № 4",
+    "relatedIds": [
+      "split-550-student",
+      "split-550-key"
+    ]
   },
   {
     "id": "1pObnzX6D4Jin7KadTq980x-bzQktAFlK",
@@ -8576,14 +8980,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Аудирование — Подарки, традиции дарения и Новый год — Исходник",
     "type": "Аудирование",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/1gSSqlPFwgnjNz-nbaZ9rWfUE37FWPPM9/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Подарки, традиции дарения и Новый год",
     "originalTitle": "22122026 11 АУДИРОВАНИЕ.docx",
-    "previousTitle": "Аудирование"
+    "previousTitle": "Аудирование",
+    "relatedIds": [
+      "split-556-student",
+      "split-556-key"
+    ]
   },
   {
     "id": "1wcYuYhb9XmDOdEZJG9v9pfFpEfT0ewuV",
@@ -8640,14 +9048,18 @@ window.CATALOG = [
     "w": 16,
     "title": "Чтение — Рождество и Новый год: традиции и потребление — Исходник",
     "type": "Чтение",
-    "role": "archive",
+    "role": "source",
     "format": "DOCX",
     "url": "https://docs.google.com/document/d/11Gc8jeWEMTgYbvh_r9fRz8I1kj2Az1Uz/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "local": false,
     "desc": "Исходник с ответами. Разделённые версии доступны в разделах «Материалы» и «Ключи и методика».",
     "topic": "Рождество и Новый год: традиции и потребление",
     "originalTitle": "23122026 11 ЧТЕНИЕ.docx",
-    "previousTitle": "Чтение"
+    "previousTitle": "Чтение",
+    "relatedIds": [
+      "split-560-student",
+      "split-560-key"
+    ]
   },
   {
     "id": "1lLmrhApayT65FQujRZXkr455osxFsdGu",
@@ -10506,14 +10918,18 @@ window.CATALOG = [
     "type": "Аудирование",
     "topic": "Продукты и питание",
     "group": "Еда и традиции",
-    "role": "archive",
+    "role": "source",
     "title": "Аудирование — Продукты и питание — Контрольная работа",
     "originalTitle": "АО 2024_25 dieta saludable.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1g7MUR6-PfODc9SPBowtrHG9IzxY_eTj0/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Аудирование — Продукты и питание — Контрольная работа"
+    "previousTitle": "Аудирование — Продукты и питание — Контрольная работа",
+    "relatedIds": [
+      "split8-0-student",
+      "split8-0-key"
+    ]
   },
   {
     "id": "split8-0-student",
@@ -10602,14 +11018,18 @@ window.CATALOG = [
     "type": "Контрольная работа",
     "topic": "Образование и грамматика",
     "group": "Школа и образование",
-    "role": "archive",
+    "role": "source",
     "title": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6, копия без ответов",
     "originalTitle": "Тренировочный вариант кр2.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1dtO5Mcsw6GgCBzkOkMKTEPNikr_HdOaE/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Текст совпадает с заданием в разделённом варианте.",
-    "previousTitle": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6, копия без ответов"
+    "previousTitle": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6, копия без ответов",
+    "relatedIds": [
+      "split8-4-student",
+      "split8-4-key"
+    ]
   },
   {
     "id": "1erGYQEp6UdNBvD55_Ckx3QWaPCWDPJY_",
@@ -10620,14 +11040,18 @@ window.CATALOG = [
     "type": "Контрольная работа",
     "topic": "Образование и грамматика",
     "group": "Школа и образование",
-    "role": "archive",
+    "role": "source",
     "title": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6",
     "originalTitle": "Тренировочный вариант кр.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1erGYQEp6UdNBvD55_Ckx3QWaPCWDPJY_/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6"
+    "previousTitle": "Контрольная работа — Образование и грамматика — Тренировочный вариант 6",
+    "relatedIds": [
+      "split8-4-student",
+      "split8-4-key"
+    ]
   },
   {
     "id": "split8-4-student",
@@ -10770,14 +11194,18 @@ window.CATALOG = [
     "type": "Контрольная работа",
     "topic": "Школа и учителя",
     "group": "Школа и образование",
-    "role": "archive",
+    "role": "source",
     "title": "Контрольная работа — Школа и учителя — Лексико-грамматический контроль № 1",
     "originalTitle": "кр 1.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1pnKO9vNYa15TmZsA_qeMwTH7DS5fvI7J/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Контрольная работа — Школа и учителя — Лексико-грамматический контроль № 1"
+    "previousTitle": "Контрольная работа — Школа и учителя — Лексико-грамматический контроль № 1",
+    "relatedIds": [
+      "split8-10-student",
+      "split8-10-key"
+    ]
   },
   {
     "id": "split8-10-student",
@@ -10960,14 +11388,18 @@ window.CATALOG = [
     "type": "Диагностика",
     "topic": "Прошедшие времена и косвенная речь",
     "group": "Грамматика",
-    "role": "archive",
+    "role": "source",
     "title": "Диагностика — Прошедшие времена и косвенная речь — Стартовый контроль, 2 варианта",
     "originalTitle": "Стартовый контроль 26-27.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1Ddd_yAxTgzotHYEpkQ2AFTrvb3VMW_hr/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Диагностика — Прошедшие времена и косвенная речь — Стартовый контроль, 2 варианта"
+    "previousTitle": "Диагностика — Прошедшие времена и косвенная речь — Стартовый контроль, 2 варианта",
+    "relatedIds": [
+      "split8-18-student",
+      "split8-18-key"
+    ]
   },
   {
     "id": "split8-18-student",
@@ -11020,14 +11452,18 @@ window.CATALOG = [
     "type": "Аудирование",
     "topic": "Дистанционное обучение",
     "group": "Школа и образование",
-    "role": "archive",
+    "role": "source",
     "title": "Аудирование — Дистанционное обучение — Тест",
     "originalTitle": "аудирование.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1PGNDzpckO80E138agaF6jkb8aKLJApCW/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Аудирование — Дистанционное обучение — Тест"
+    "previousTitle": "Аудирование — Дистанционное обучение — Тест",
+    "relatedIds": [
+      "split8-19-student",
+      "split8-19-key"
+    ]
   },
   {
     "id": "split8-19-student",
@@ -11134,14 +11570,18 @@ window.CATALOG = [
     "type": "Словарный диктант",
     "topic": "Тело человека и здоровье",
     "group": "Здоровье и медицина",
-    "role": "archive",
+    "role": "source",
     "title": "Словарный диктант — Тело человека и здоровье — Контроль лексики",
     "originalTitle": "14122026 работа.pdf",
     "format": "PDF",
     "local": false,
     "url": "https://drive.google.com/file/d/1EG7mAMkGIC50k81-fFA4oJiouV0JVzwi/view?usp=drivesdk",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Словарный диктант — Тело человека и здоровье — Контроль лексики"
+    "previousTitle": "Словарный диктант — Тело человека и здоровье — Контроль лексики",
+    "relatedIds": [
+      "split8-23-student",
+      "split8-23-key"
+    ]
   },
   {
     "id": "split8-23-student",
@@ -11374,14 +11814,18 @@ window.CATALOG = [
     "type": "Чтение",
     "topic": "Здравоохранение Испании и России",
     "group": "Здоровье и медицина",
-    "role": "archive",
+    "role": "source",
     "title": "Чтение — Здравоохранение Испании и России — Таблица сравнения",
     "originalTitle": "Comparacion_sanidad_Espana_Rusia.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1l77kJyLACqV-3r8FbZx-va6sMWFA3NfA/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Чтение — Здравоохранение Испании и России — Таблица сравнения"
+    "previousTitle": "Чтение — Здравоохранение Испании и России — Таблица сравнения",
+    "relatedIds": [
+      "split8-34-student",
+      "split8-34-key"
+    ]
   },
   {
     "id": "split8-34-student",
@@ -11506,14 +11950,17 @@ window.CATALOG = [
     "type": "Дискуссия",
     "topic": "Испанская семья",
     "group": "Семья и общество",
-    "role": "archive",
+    "role": "source",
     "title": "Дискуссия — Испанская семья — Анкета, второй исходник",
     "originalTitle": "8 класс тема семья.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1r4gDD5VVJ_cWynEbJKvOeb62WL62UgpF/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Текст совпадает с анкетой в разделе «Материалы».",
-    "previousTitle": "Дискуссия — Испанская семья — Анкета, второй исходник"
+    "previousTitle": "Дискуссия — Испанская семья — Анкета, второй исходник",
+    "relatedIds": [
+      "1uioYxjZzXgkO7YTFIvE8TUJEC3W3AHYS"
+    ]
   },
   {
     "id": "1H7sOsmZw8SXiPHgYwMjouaxIugmAf5RT",
@@ -11596,14 +12043,18 @@ window.CATALOG = [
     "type": "Устная часть",
     "topic": "Качества хорошего учителя",
     "group": "Школа и образование",
-    "role": "archive",
+    "role": "source",
     "title": "Устная часть — Качества хорошего учителя — План и речевые опоры",
     "originalTitle": "8 КЛАСС ОТВЕТ НА ВОПРОС ПРО УЧИТЕЛЕЙ 2.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1auG3mUbm6PC7IlnOuWg_bK2Xqkf1x0Di/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Устная часть — Качества хорошего учителя — План и речевые опоры"
+    "previousTitle": "Устная часть — Качества хорошего учителя — План и речевые опоры",
+    "relatedIds": [
+      "split8-45-student",
+      "split8-45-key"
+    ]
   },
   {
     "id": "split8-45-student",
@@ -11770,7 +12221,7 @@ window.CATALOG = [
     "format": "PDF",
     "local": false,
     "url": "https://drive.google.com/file/d/1RZYQ9uoZxL-P09SmjAr1UjQWUggblcQO/view?usp=drivesdk",
-    "desc": "Требуется проверка формулировок по первой помощи перед использованием.",
+    "desc": "Не раздавать без проверки: некоторые рекомендации первой помощи в исходнике могут быть небезопасны. Нужна редакция по актуальным рекомендациям.",
     "previousTitle": "Лексика — Травмы и первая помощь — Соотнесение понятий"
   },
   {
@@ -11782,14 +12233,18 @@ window.CATALOG = [
     "type": "Видео",
     "topic": "Зависимость от социальных сетей",
     "group": "Медиа и технологии",
-    "role": "archive",
+    "role": "source",
     "title": "Видео — Зависимость от социальных сетей — Вопросы и задания",
     "originalTitle": "8 КЛАСС ВИДЕО ПРО ИНТЕРНЕТ ЗАВИСИМОСТЬ.docx",
     "format": "DOCX",
     "local": false,
     "url": "https://docs.google.com/document/d/1QY4BWlM-NR4l115SToOno5y06KSvz5Sm/edit?usp=drivesdk&ouid=110924070077238921426&rtpof=true&sd=true",
     "desc": "Исходник. Задание и ответы доступны отдельными файлами.",
-    "previousTitle": "Видео — Зависимость от социальных сетей — Вопросы и задания"
+    "previousTitle": "Видео — Зависимость от социальных сетей — Вопросы и задания",
+    "relatedIds": [
+      "split8-53-student",
+      "split8-53-key"
+    ]
   },
   {
     "id": "split8-53-student",
@@ -11918,7 +12373,7 @@ window.CATALOG = [
     "type": "Рабочий лист",
     "topic": "Тело человека",
     "group": "Здоровье и медицина",
-    "role": "archive",
+    "role": "source",
     "title": "Рабочий лист — Тело человека — Утверждения и монолог, версия 2",
     "originalTitle": "El cuerpo humano — números y vocabulario (8 класс)-selection.pdf",
     "format": "PDF",
@@ -12044,7 +12499,7 @@ window.CATALOG = [
     "type": "Грамматика",
     "topic": "Cuando и Subjuntivo",
     "group": "Грамматика",
-    "role": "archive",
+    "role": "source",
     "title": "Грамматика — Cuando и Subjuntivo — Комплект с инфографикой",
     "originalTitle": "рабочий документ.pdf",
     "format": "PDF",
@@ -12104,7 +12559,7 @@ window.CATALOG = [
     "type": "Грамматика",
     "topic": "Cuando и Subjuntivo",
     "group": "Грамматика",
-    "role": "archive",
+    "role": "source",
     "title": "Грамматика — Cuando и Subjuntivo — Исследование правила, Word",
     "originalTitle": "descubre_la_regla_cuando_subjuntivo.docx",
     "format": "DOCX",
@@ -12222,7 +12677,7 @@ window.CATALOG = [
     "type": "Грамматика",
     "topic": "Cuando и Subjuntivo",
     "group": "Грамматика",
-    "role": "archive",
+    "role": "source",
     "title": "Грамматика — Cuando и Subjuntivo — Исследование правила, PDF",
     "originalTitle": "рабочий лист Исследование и.pdf",
     "format": "PDF",
@@ -12336,7 +12791,7 @@ window.CATALOG = [
     "type": "Грамматика",
     "topic": "Согласование времён",
     "group": "Грамматика",
-    "role": "archive",
+    "role": "source",
     "title": "Грамматика — Согласование времён — Домино",
     "originalTitle": "ДОМИНО.docx",
     "format": "DOCX",
@@ -12510,7 +12965,7 @@ window.CATALOG = [
     "format": "MP4",
     "local": false,
     "url": "https://drive.google.com/file/d/1NSTodbmciWuZ-UQYIeBqliVizbUXbl56/view?usp=drivesdk",
-    "desc": "Содержание видео не проверено; перед использованием просмотрите запись.",
+    "desc": "Видеозапись не проверена по содержанию и пока не связана с заданием.",
     "previousTitle": "Видео — Рождество в Испании — Запись для проверки"
   },
   {
@@ -12548,5 +13003,1456 @@ window.CATALOG = [
     "url": "https://drive.google.com/file/d/1D6bY7w4Fw8zN7kW6ucJ9XQFkuohqi6vg/view?usp=drivesdk",
     "desc": "",
     "previousTitle": "Устная часть — Подготовка к зачёту — Четыре изображения"
+  },
+  {
+    "id": "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-student",
+    "g": 10,
+    "w": 12,
+    "title": "Контрольная работа — Сказка «Король-дракон»: профессии и путешествия — № 3 — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/001-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Сказка «Король-дракон»: профессии и путешествия",
+    "previousTitle": "Контрольная работа № 3",
+    "pair": "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI",
+    "downloadName": "10 класс — Неделя 12 — Контрольная работа — Сказка «Король-дракон»– профессии и путешествия — № 3 — Задания.docx"
+  },
+  {
+    "id": "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI-key",
+    "g": 10,
+    "w": 12,
+    "title": "Контрольная работа — Сказка «Король-дракон»: профессии и путешествия — № 3 — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/001-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Сказка «Король-дракон»: профессии и путешествия",
+    "previousTitle": "Контрольная работа № 3",
+    "pair": "review-1cQLAHCPLdvUotEEoKJ1XF4bnvcex2iRI",
+    "downloadName": "10 класс — Неделя 12 — Контрольная работа — Сказка «Король-дракон»– профессии и путешествия — № 3 — Ключи.docx"
+  },
+  {
+    "id": "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf-student",
+    "g": 10,
+    "w": 12,
+    "title": "Чтение — Рок-музыка и музыканты — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/002-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Рок-музыка и музыканты",
+    "previousTitle": "Чтение",
+    "pair": "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf",
+    "downloadName": "10 класс — Неделя 12 — Чтение — Рок-музыка и музыканты — Задания.docx"
+  },
+  {
+    "id": "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf-key",
+    "g": 10,
+    "w": 12,
+    "title": "Чтение — Рок-музыка и музыканты — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/002-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Рок-музыка и музыканты",
+    "previousTitle": "Чтение",
+    "pair": "review-134NT9tpz1s2KGKhAEQmUwyDS7buY_kUf",
+    "downloadName": "10 класс — Неделя 12 — Чтение — Рок-музыка и музыканты — Ключи.docx"
+  },
+  {
+    "id": "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq-student",
+    "g": 10,
+    "w": 13,
+    "title": "Чтение — Бег и отношение к спорту — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/004-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Бег и отношение к спорту",
+    "previousTitle": "Чтение",
+    "pair": "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq",
+    "downloadName": "10 класс — Неделя 13 — Чтение — Бег и отношение к спорту — Задания.docx"
+  },
+  {
+    "id": "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq-key",
+    "g": 10,
+    "w": 13,
+    "title": "Чтение — Бег и отношение к спорту — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/004-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Бег и отношение к спорту",
+    "previousTitle": "Чтение",
+    "pair": "review-1UJmL7H-VyDITBHQHB2hEuyqtPPo5lQIq",
+    "downloadName": "10 класс — Неделя 13 — Чтение — Бег и отношение к спорту — Ключи.docx"
+  },
+  {
+    "id": "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv-student",
+    "g": 11,
+    "w": 12,
+    "title": "Устная часть — Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности — ЕГЭ, задания 1–2 — Задания",
+    "type": "Устная часть",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/006-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности",
+    "previousTitle": "Устная часть ЕГЭ · задания 1–2",
+    "pair": "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv",
+    "downloadName": "11 класс — Неделя 12 — Устная часть — Задание 1– безопасность в интернете; задание 2– мастер-класс по кибербезопасности — ЕГЭ, задания 1–2 — Задания.docx"
+  },
+  {
+    "id": "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv-key",
+    "g": 11,
+    "w": 12,
+    "title": "Устная часть — Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности — ЕГЭ, задания 1–2 — Ключи",
+    "type": "Устная часть",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/006-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Задание 1: безопасность в интернете; задание 2: мастер-класс по кибербезопасности",
+    "previousTitle": "Устная часть ЕГЭ · задания 1–2",
+    "pair": "review-1v85Ss_bMNOfd4D_aty0yMwvZQIw1YhVv",
+    "downloadName": "11 класс — Неделя 12 — Устная часть — Задание 1– безопасность в интернете; задание 2– мастер-класс по кибербезопасности — ЕГЭ, задания 1–2 — Ключи.docx"
+  },
+  {
+    "id": "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0-student",
+    "g": 11,
+    "w": 12,
+    "title": "Контрольная работа — Доколумбова Америка и легенда об Эльдорадо — № 3 — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/007-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Доколумбова Америка и легенда об Эльдорадо",
+    "previousTitle": "Контрольная работа № 3",
+    "pair": "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0",
+    "downloadName": "11 класс — Неделя 12 — Контрольная работа — Доколумбова Америка и легенда об Эльдорадо — № 3 — Задания.docx"
+  },
+  {
+    "id": "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0-key",
+    "g": 11,
+    "w": 12,
+    "title": "Контрольная работа — Доколумбова Америка и легенда об Эльдорадо — № 3 — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/007-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Доколумбова Америка и легенда об Эльдорадо",
+    "previousTitle": "Контрольная работа № 3",
+    "pair": "review-1U4C-BuRs_OG3l4cLfuuxSnTEhc99HnA0",
+    "downloadName": "11 класс — Неделя 12 — Контрольная работа — Доколумбова Америка и легенда об Эльдорадо — № 3 — Ключи.docx"
+  },
+  {
+    "id": "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb-student",
+    "g": 11,
+    "w": 12,
+    "title": "Чтение — Безопасность в интернете — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/008-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Безопасность в интернете",
+    "previousTitle": "Чтение",
+    "pair": "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb",
+    "downloadName": "11 класс — Неделя 12 — Чтение — Безопасность в интернете — Задания.docx"
+  },
+  {
+    "id": "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb-key",
+    "g": 11,
+    "w": 12,
+    "title": "Чтение — Безопасность в интернете — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/008-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Безопасность в интернете",
+    "previousTitle": "Чтение",
+    "pair": "review-11_4OFlwOhLBxGm2s3HFNVtELeIvFW-Eb",
+    "downloadName": "11 класс — Неделя 12 — Чтение — Безопасность в интернете — Ключи.docx"
+  },
+  {
+    "id": "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U-student",
+    "g": 11,
+    "w": 13,
+    "title": "Чтение — Библиотека вещей и совместное потребление — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/011-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Библиотека вещей и совместное потребление",
+    "previousTitle": "Чтение",
+    "pair": "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U",
+    "downloadName": "11 класс — Неделя 13 — Чтение — Библиотека вещей и совместное потребление — Задания.docx"
+  },
+  {
+    "id": "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U-key",
+    "g": 11,
+    "w": 13,
+    "title": "Чтение — Библиотека вещей и совместное потребление — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/011-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Библиотека вещей и совместное потребление",
+    "previousTitle": "Чтение",
+    "pair": "review-1-Xpdpxo6x7GzCbNq8TtGEKrGIIWZWX-U",
+    "downloadName": "11 класс — Неделя 13 — Чтение — Библиотека вещей и совместное потребление — Ключи.docx"
+  },
+  {
+    "id": "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ-student",
+    "g": 10,
+    "w": 12,
+    "title": "Аудирование — Рождественские распродажи и покупки — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/012-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Рождественские распродажи и покупки",
+    "previousTitle": "Аудирование",
+    "pair": "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ",
+    "downloadName": "10 класс — Неделя 12 — Аудирование — Рождественские распродажи и покупки — Задания.docx"
+  },
+  {
+    "id": "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ-key",
+    "g": 10,
+    "w": 12,
+    "title": "Аудирование — Рождественские распродажи и покупки — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/012-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа. В исходнике отмечена необходимость сверить пункт F с записью.",
+    "topic": "Рождественские распродажи и покупки",
+    "previousTitle": "Аудирование",
+    "pair": "review-1ukrvKmyXucdhTpIMKHXSOmFMT20i0KUJ",
+    "downloadName": "10 класс — Неделя 12 — Аудирование — Рождественские распродажи и покупки — Ключи.docx"
+  },
+  {
+    "id": "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx-student",
+    "g": 10,
+    "w": 13,
+    "title": "Аудирование — Образование: курсы арабского языка — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/013-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Образование: курсы арабского языка",
+    "previousTitle": "Аудирование",
+    "pair": "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx",
+    "downloadName": "10 класс — Неделя 13 — Аудирование — Образование– курсы арабского языка — Задания.docx"
+  },
+  {
+    "id": "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx-key",
+    "g": 10,
+    "w": 13,
+    "title": "Аудирование — Образование: курсы арабского языка — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/013-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Образование: курсы арабского языка",
+    "previousTitle": "Аудирование",
+    "pair": "review-1FRejUQtVvdPpVmOEEip_EL8fZhmRPgfx",
+    "downloadName": "10 класс — Неделя 13 — Аудирование — Образование– курсы арабского языка — Ключи.docx"
+  },
+  {
+    "id": "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-student",
+    "g": 11,
+    "w": 12,
+    "title": "Аудирование — Путешествия по Латинской Америке — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/014-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Путешествия по Латинской Америке",
+    "previousTitle": "Аудирование",
+    "pair": "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI",
+    "downloadName": "11 класс — Неделя 12 — Аудирование — Путешествия по Латинской Америке — Задания.docx"
+  },
+  {
+    "id": "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI-key",
+    "g": 11,
+    "w": 12,
+    "title": "Аудирование — Путешествия по Латинской Америке — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/014-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Путешествия по Латинской Америке",
+    "previousTitle": "Аудирование",
+    "pair": "review-1FS1IhEkEQ6W_r-aQIugB-6gp6q8MIOYI",
+    "downloadName": "11 класс — Неделя 12 — Аудирование — Путешествия по Латинской Америке — Ключи.docx"
+  },
+  {
+    "id": "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70-student",
+    "sourceIndex": 18,
+    "g": 10,
+    "w": 1,
+    "title": "Пресса и дискуссия — Информационная грамотность — Задания",
+    "type": "Пресса и дискуссия",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/016-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Информационная грамотность",
+    "originalTitle": "02092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "pair": "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70",
+    "downloadName": "10 класс — Неделя 1 — Пресса и дискуссия — Информационная грамотность — Задания.docx"
+  },
+  {
+    "id": "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70-key",
+    "sourceIndex": 18,
+    "g": 10,
+    "w": 1,
+    "title": "Пресса и дискуссия — Информационная грамотность — Ключи",
+    "type": "Пресса и дискуссия",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/016-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Информационная грамотность",
+    "originalTitle": "02092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "pair": "review-1IeNH5iwZ-ARTN7oZjSisKvi6UfMXkK70",
+    "downloadName": "10 класс — Неделя 1 — Пресса и дискуссия — Информационная грамотность — Ключи.docx"
+  },
+  {
+    "id": "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh-student",
+    "sourceIndex": 47,
+    "g": 10,
+    "w": 2,
+    "title": "Контрольная работа — Легенда о фонтане молодости — Стартовый контроль — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/019-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Легенда о фонтане молодости",
+    "originalTitle": "09092026 10 КЛАСС СТАРТОВЫЙ КОНТРОЛЬ.docx",
+    "previousTitle": "Стартовый контроль",
+    "pair": "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh",
+    "downloadName": "10 класс — Неделя 2 — Контрольная работа — Легенда о фонтане молодости — Стартовый контроль — Задания.docx"
+  },
+  {
+    "id": "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh-key",
+    "sourceIndex": 47,
+    "g": 10,
+    "w": 2,
+    "title": "Контрольная работа — Легенда о фонтане молодости — Стартовый контроль — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/019-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Легенда о фонтане молодости",
+    "originalTitle": "09092026 10 КЛАСС СТАРТОВЫЙ КОНТРОЛЬ.docx",
+    "previousTitle": "Стартовый контроль",
+    "pair": "review-1Iz_x4mCKs6DnRrvYPBxPXxsLtji_0BTh",
+    "downloadName": "10 класс — Неделя 2 — Контрольная работа — Легенда о фонтане молодости — Стартовый контроль — Ключи.docx"
+  },
+  {
+    "id": "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI-student",
+    "sourceIndex": 58,
+    "g": 10,
+    "w": 3,
+    "title": "Аудирование — Транспорт: автомобиль на сжатом воздухе — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/020-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Транспорт: автомобиль на сжатом воздухе",
+    "originalTitle": "15092026 10  АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI",
+    "downloadName": "10 класс — Неделя 3 — Аудирование — Транспорт– автомобиль на сжатом воздухе — Задания.docx"
+  },
+  {
+    "id": "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI-key",
+    "sourceIndex": 58,
+    "g": 10,
+    "w": 3,
+    "title": "Аудирование — Транспорт: автомобиль на сжатом воздухе — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/020-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Транспорт: автомобиль на сжатом воздухе",
+    "originalTitle": "15092026 10  АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1Cka90QMMMJkF_AlL9_YCg4nQ3FPwmzHI",
+    "downloadName": "10 класс — Неделя 3 — Аудирование — Транспорт– автомобиль на сжатом воздухе — Ключи.docx"
+  },
+  {
+    "id": "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ-student",
+    "sourceIndex": 70,
+    "g": 10,
+    "w": 4,
+    "title": "Чтение — Институт Сервантеса — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/021-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Институт Сервантеса",
+    "originalTitle": "21092026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ",
+    "downloadName": "10 класс — Неделя 4 — Чтение — Институт Сервантеса — Задания.docx"
+  },
+  {
+    "id": "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ-key",
+    "sourceIndex": 70,
+    "g": 10,
+    "w": 4,
+    "title": "Чтение — Институт Сервантеса — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/021-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Институт Сервантеса",
+    "originalTitle": "21092026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1RF_ABpfoUzinntoryalgftfHemGDGLJZ",
+    "downloadName": "10 класс — Неделя 4 — Чтение — Институт Сервантеса — Ключи.docx"
+  },
+  {
+    "id": "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1-student",
+    "sourceIndex": 73,
+    "g": 10,
+    "w": 4,
+    "title": "Аудирование — Испанская монархия: вручение ордена Золотого руна — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/022-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Испанская монархия: вручение ордена Золотого руна",
+    "originalTitle": "22092026 10 АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1",
+    "downloadName": "10 класс — Неделя 4 — Аудирование — Испанская монархия– вручение ордена Золотого руна — Задания.docx"
+  },
+  {
+    "id": "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1-key",
+    "sourceIndex": 73,
+    "g": 10,
+    "w": 4,
+    "title": "Аудирование — Испанская монархия: вручение ордена Золотого руна — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/022-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Испанская монархия: вручение ордена Золотого руна",
+    "originalTitle": "22092026 10 АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-14laNLcRwkZS5_5UwC5ls1whV8A3QaQW1",
+    "downloadName": "10 класс — Неделя 4 — Аудирование — Испанская монархия– вручение ордена Золотого руна — Ключи.docx"
+  },
+  {
+    "id": "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad-student",
+    "sourceIndex": 77,
+    "g": 10,
+    "w": 4,
+    "title": "Контрольная работа — Легенда о непобедимой любви; жизнь в Париже — № 1 — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/023-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Легенда о непобедимой любви; жизнь в Париже",
+    "originalTitle": "23092026 10 КР 1.docx",
+    "previousTitle": "Контрольная работа № 1",
+    "pair": "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad",
+    "downloadName": "10 класс — Неделя 4 — Контрольная работа — Легенда о непобедимой любви; жизнь в Париже — № 1 — Задания.docx"
+  },
+  {
+    "id": "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad-key",
+    "sourceIndex": 77,
+    "g": 10,
+    "w": 4,
+    "title": "Контрольная работа — Легенда о непобедимой любви; жизнь в Париже — № 1 — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/023-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Легенда о непобедимой любви; жизнь в Париже",
+    "originalTitle": "23092026 10 КР 1.docx",
+    "previousTitle": "Контрольная работа № 1",
+    "pair": "review-1sUk15U5tzM_meAfHp71kbgv8uc1rcOad",
+    "downloadName": "10 класс — Неделя 4 — Контрольная работа — Легенда о непобедимой любви; жизнь в Париже — № 1 — Ключи.docx"
+  },
+  {
+    "id": "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc-student",
+    "sourceIndex": 111,
+    "g": 10,
+    "w": 6,
+    "title": "Чтение — Семья и покупки в супермаркете — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/026-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Семья и покупки в супермаркете",
+    "originalTitle": "07102026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc",
+    "downloadName": "10 класс — Неделя 6 — Чтение — Семья и покупки в супермаркете — Задания.docx"
+  },
+  {
+    "id": "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc-key",
+    "sourceIndex": 111,
+    "g": 10,
+    "w": 6,
+    "title": "Чтение — Семья и покупки в супермаркете — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/026-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Семья и покупки в супермаркете",
+    "originalTitle": "07102026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1N7YEe-pC8VsPdZPkDQOzP1C4NiOPwMSc",
+    "downloadName": "10 класс — Неделя 6 — Чтение — Семья и покупки в супермаркете — Ключи.docx"
+  },
+  {
+    "id": "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X-student",
+    "sourceIndex": 124,
+    "g": 10,
+    "w": 7,
+    "title": "Аудирование — Изменения городской улицы и районные магазины — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/027-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Изменения городской улицы и районные магазины",
+    "originalTitle": "13102026 10 АУДИРОВАНИЕ.doc",
+    "previousTitle": "Аудирование",
+    "pair": "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X",
+    "downloadName": "10 класс — Неделя 7 — Аудирование — Изменения городской улицы и районные магазины — Задания.docx"
+  },
+  {
+    "id": "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X-key",
+    "sourceIndex": 124,
+    "g": 10,
+    "w": 7,
+    "title": "Аудирование — Изменения городской улицы и районные магазины — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/027-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа. Ответы перенесены из исходника; пункт D требует сверки с записью.",
+    "topic": "Изменения городской улицы и районные магазины",
+    "originalTitle": "13102026 10 АУДИРОВАНИЕ.doc",
+    "previousTitle": "Аудирование",
+    "pair": "review-18COwhSVPlIVrUPKQQ3cV3Cu3lm41qa0X",
+    "downloadName": "10 класс — Неделя 7 — Аудирование — Изменения городской улицы и районные магазины — Ключи.docx"
+  },
+  {
+    "id": "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz-student",
+    "sourceIndex": 137,
+    "g": 10,
+    "w": 8,
+    "title": "Чтение — Хосе де Сан-Мартин и независимость Латинской Америки — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/028-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Хосе де Сан-Мартин и независимость Латинской Америки",
+    "originalTitle": "19102025 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz",
+    "downloadName": "10 класс — Неделя 8 — Чтение — Хосе де Сан-Мартин и независимость Латинской Америки — Задания.docx"
+  },
+  {
+    "id": "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz-key",
+    "sourceIndex": 137,
+    "g": 10,
+    "w": 8,
+    "title": "Чтение — Хосе де Сан-Мартин и независимость Латинской Америки — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/028-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Хосе де Сан-Мартин и независимость Латинской Америки",
+    "originalTitle": "19102025 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1GiCxf51xyuNjWPLlkqAhEHhSQwtaeCYz",
+    "downloadName": "10 класс — Неделя 8 — Чтение — Хосе де Сан-Мартин и независимость Латинской Америки — Ключи.docx"
+  },
+  {
+    "id": "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9-student",
+    "sourceIndex": 141,
+    "g": 10,
+    "w": 8,
+    "title": "Аудирование — Хобби и увлечения — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/029-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Хобби и увлечения",
+    "originalTitle": "20102026 10 АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9",
+    "downloadName": "10 класс — Неделя 8 — Аудирование — Хобби и увлечения — Задания.docx"
+  },
+  {
+    "id": "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9-key",
+    "sourceIndex": 141,
+    "g": 10,
+    "w": 8,
+    "title": "Аудирование — Хобби и увлечения — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/029-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Хобби и увлечения",
+    "originalTitle": "20102026 10 АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-11o_p8loI_2kLoeXVl4nUnNkNomlWFac9",
+    "downloadName": "10 класс — Неделя 8 — Аудирование — Хобби и увлечения — Ключи.docx"
+  },
+  {
+    "id": "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu-student",
+    "sourceIndex": 145,
+    "g": 10,
+    "w": 8,
+    "title": "Контрольная работа — Путешествие по Европе — Проверочный тест 2 — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/030-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Путешествие по Европе",
+    "originalTitle": "21102026 10  ПРОВЕРОЧНЫЙ ТЕСТ 2.docx",
+    "previousTitle": "Проверочный тест 2",
+    "pair": "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu",
+    "downloadName": "10 класс — Неделя 8 — Контрольная работа — Путешествие по Европе — Проверочный тест 2 — Задания.docx"
+  },
+  {
+    "id": "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu-key",
+    "sourceIndex": 145,
+    "g": 10,
+    "w": 8,
+    "title": "Контрольная работа — Путешествие по Европе — Проверочный тест 2 — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/030-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Путешествие по Европе",
+    "originalTitle": "21102026 10  ПРОВЕРОЧНЫЙ ТЕСТ 2.docx",
+    "previousTitle": "Проверочный тест 2",
+    "pair": "review-1geJAty_XK7XlBOE33NJQsjRsSK7tiVFu",
+    "downloadName": "10 класс — Неделя 8 — Контрольная работа — Путешествие по Европе — Проверочный тест 2 — Ключи.docx"
+  },
+  {
+    "id": "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx-student",
+    "sourceIndex": 181,
+    "g": 10,
+    "w": 10,
+    "title": "Чтение — Экология и ответственное потребление — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/034-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Экология и ответственное потребление",
+    "originalTitle": "11112026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx",
+    "downloadName": "10 класс — Неделя 10 — Чтение — Экология и ответственное потребление — Задания.docx"
+  },
+  {
+    "id": "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx-key",
+    "sourceIndex": 181,
+    "g": 10,
+    "w": 10,
+    "title": "Чтение — Экология и ответственное потребление — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/034-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Экология и ответственное потребление",
+    "originalTitle": "11112026 10 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1PsbXoEeOBjGsaHugeTdUoBZh9UV7gepx",
+    "downloadName": "10 класс — Неделя 10 — Чтение — Экология и ответственное потребление — Ключи.docx"
+  },
+  {
+    "id": "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb-student",
+    "sourceIndex": 194,
+    "g": 10,
+    "w": 11,
+    "title": "Чтение — Ответственность и работа в команде — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/036-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Ответственность и работа в команде",
+    "originalTitle": "17112026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb",
+    "downloadName": "10 класс — Неделя 11 — Чтение — Ответственность и работа в команде — Задания.docx"
+  },
+  {
+    "id": "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb-key",
+    "sourceIndex": 194,
+    "g": 10,
+    "w": 11,
+    "title": "Чтение — Ответственность и работа в команде — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/036-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Ответственность и работа в команде",
+    "originalTitle": "17112026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LxmlVhcWK7rBm4KwD5hOtyWFc-lZdEGb",
+    "downloadName": "10 класс — Неделя 11 — Чтение — Ответственность и работа в команде — Ключи.docx"
+  },
+  {
+    "id": "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf-student",
+    "sourceIndex": 347,
+    "g": 11,
+    "w": 1,
+    "title": "Чтение — Разные темы: космос, путешествия и культура — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/054-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Разные темы: космос, путешествия и культура",
+    "originalTitle": "02092026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf",
+    "downloadName": "11 класс — Неделя 1 — Чтение — Разные темы– космос, путешествия и культура — Задания.docx"
+  },
+  {
+    "id": "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf-key",
+    "sourceIndex": 347,
+    "g": 11,
+    "w": 1,
+    "title": "Чтение — Разные темы: космос, путешествия и культура — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/054-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Разные темы: космос, путешествия и культура",
+    "originalTitle": "02092026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LgIBJ_fL6tjPIm_GuN_sToYIXgbhXJHf",
+    "downloadName": "11 класс — Неделя 1 — Чтение — Разные темы– космос, путешествия и культура — Ключи.docx"
+  },
+  {
+    "id": "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da-student",
+    "sourceIndex": 371,
+    "g": 11,
+    "w": 2,
+    "title": "Чтение — Живопись: Франсиско Гойя — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/057-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Живопись: Франсиско Гойя",
+    "originalTitle": "07092026 11 КЛАСС ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da",
+    "downloadName": "11 класс — Неделя 2 — Чтение — Живопись– Франсиско Гойя — Задания.docx"
+  },
+  {
+    "id": "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da-key",
+    "sourceIndex": 371,
+    "g": 11,
+    "w": 2,
+    "title": "Чтение — Живопись: Франсиско Гойя — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/057-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Живопись: Франсиско Гойя",
+    "originalTitle": "07092026 11 КЛАСС ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1-5FvvSZ20lAKXQZz4pgZeR-qYE8Ko7da",
+    "downloadName": "11 класс — Неделя 2 — Чтение — Живопись– Франсиско Гойя — Ключи.docx"
+  },
+  {
+    "id": "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo-student",
+    "sourceIndex": 375,
+    "g": 11,
+    "w": 2,
+    "title": "Пресса и дискуссия — Информационная грамотность — Задания",
+    "type": "Пресса и дискуссия",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/058-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Информационная грамотность",
+    "originalTitle": "08092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "pair": "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo",
+    "downloadName": "11 класс — Неделя 2 — Пресса и дискуссия — Информационная грамотность — Задания.docx"
+  },
+  {
+    "id": "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo-key",
+    "sourceIndex": 375,
+    "g": 11,
+    "w": 2,
+    "title": "Пресса и дискуссия — Информационная грамотность — Ключи",
+    "type": "Пресса и дискуссия",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/058-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Информационная грамотность",
+    "originalTitle": "08092026 10 КЛАСС ПРЕССА 10 ИНФОРМАЦИОННАЯ ГРАМОТНОСТЬ.docx",
+    "previousTitle": "Пресса 10 информационная грамотность",
+    "pair": "review-1PJWEquKJMJYZkSqgIbxHsmSsjJ8ygjGo",
+    "downloadName": "11 класс — Неделя 2 — Пресса и дискуссия — Информационная грамотность — Ключи.docx"
+  },
+  {
+    "id": "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv-student",
+    "sourceIndex": 379,
+    "g": 11,
+    "w": 2,
+    "title": "Контрольная работа — Входная диагностика: грамматика и лексика — Входная диагностика — Задания",
+    "type": "Контрольная работа",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/059-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Входная диагностика: грамматика и лексика",
+    "originalTitle": "09092026 11 КЛАСС ВХОДНАЯ ДИАГНОСТИКА.docx",
+    "previousTitle": "Входная диагностика",
+    "pair": "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv",
+    "downloadName": "11 класс — Неделя 2 — Контрольная работа — Входная диагностика– грамматика и лексика — Входная диагностика — Задания.docx"
+  },
+  {
+    "id": "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv-key",
+    "sourceIndex": 379,
+    "g": 11,
+    "w": 2,
+    "title": "Контрольная работа — Входная диагностика: грамматика и лексика — Входная диагностика — Ключи",
+    "type": "Контрольная работа",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/059-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Входная диагностика: грамматика и лексика",
+    "originalTitle": "09092026 11 КЛАСС ВХОДНАЯ ДИАГНОСТИКА.docx",
+    "previousTitle": "Входная диагностика",
+    "pair": "review-1RWsRw-ejWhuhAwkbySC3hYqU5Yye4ajv",
+    "downloadName": "11 класс — Неделя 2 — Контрольная работа — Входная диагностика– грамматика и лексика — Входная диагностика — Ключи.docx"
+  },
+  {
+    "id": "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2-student",
+    "sourceIndex": 392,
+    "g": 11,
+    "w": 3,
+    "title": "Чтение — История Мадридского метро — АО — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/060-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "История Мадридского метро",
+    "originalTitle": "16092026 11 АО ЧТЕНИЕ.docx",
+    "previousTitle": "АО чтение",
+    "pair": "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2",
+    "downloadName": "11 класс — Неделя 3 — Чтение — История Мадридского метро — АО — Задания.docx"
+  },
+  {
+    "id": "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2-key",
+    "sourceIndex": 392,
+    "g": 11,
+    "w": 3,
+    "title": "Чтение — История Мадридского метро — АО — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/060-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "История Мадридского метро",
+    "originalTitle": "16092026 11 АО ЧТЕНИЕ.docx",
+    "previousTitle": "АО чтение",
+    "pair": "review-1RSZQEcX1tqNfei7KuyAp0gzgy0WRiiu2",
+    "downloadName": "11 класс — Неделя 3 — Чтение — История Мадридского метро — АО — Ключи.docx"
+  },
+  {
+    "id": "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m-student",
+    "sourceIndex": 400,
+    "g": 11,
+    "w": 4,
+    "title": "Чтение — География: Камчатка — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/062-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "География: Камчатка",
+    "originalTitle": "21092026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m",
+    "downloadName": "11 класс — Неделя 4 — Чтение — География– Камчатка — Задания.docx"
+  },
+  {
+    "id": "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m-key",
+    "sourceIndex": 400,
+    "g": 11,
+    "w": 4,
+    "title": "Чтение — География: Камчатка — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/062-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "География: Камчатка",
+    "originalTitle": "21092026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1LSsmJ2TqINc1-CIOEkUEQcLD-iV5ux0m",
+    "downloadName": "11 класс — Неделя 4 — Чтение — География– Камчатка — Ключи.docx"
+  },
+  {
+    "id": "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ-student",
+    "sourceIndex": 413,
+    "g": 11,
+    "w": 5,
+    "title": "Лексико-грамматический тест — Градостроительство: район ЗИЛ в Москве — Задания",
+    "type": "Лексико-грамматический тест",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/065-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Градостроительство: район ЗИЛ в Москве",
+    "originalTitle": "28092026 11 ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ",
+    "downloadName": "11 класс — Неделя 5 — Лексико-грамматический тест — Градостроительство– район ЗИЛ в Москве — Задания.docx"
+  },
+  {
+    "id": "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ-key",
+    "sourceIndex": 413,
+    "g": 11,
+    "w": 5,
+    "title": "Лексико-грамматический тест — Градостроительство: район ЗИЛ в Москве — Ключи",
+    "type": "Лексико-грамматический тест",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/065-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Градостроительство: район ЗИЛ в Москве",
+    "originalTitle": "28092026 11 ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-1ounI4H_diAFfGsd9E6n4uPaYF4LTYygJ",
+    "downloadName": "11 класс — Неделя 5 — Лексико-грамматический тест — Градостроительство– район ЗИЛ в Москве — Ключи.docx"
+  },
+  {
+    "id": "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID-student",
+    "sourceIndex": 415,
+    "g": 11,
+    "w": 5,
+    "title": "Аудирование — Саморазвитие и образ жизни — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/066-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Саморазвитие и образ жизни",
+    "originalTitle": "29092026 11 КЛАСС АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID",
+    "downloadName": "11 класс — Неделя 5 — Аудирование — Саморазвитие и образ жизни — Задания.docx"
+  },
+  {
+    "id": "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID-key",
+    "sourceIndex": 415,
+    "g": 11,
+    "w": 5,
+    "title": "Аудирование — Саморазвитие и образ жизни — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/066-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Саморазвитие и образ жизни",
+    "originalTitle": "29092026 11 КЛАСС АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1qExjtz1hQIDTG6H02glyaEAOMl1NbtID",
+    "downloadName": "11 класс — Неделя 5 — Аудирование — Саморазвитие и образ жизни — Ключи.docx"
+  },
+  {
+    "id": "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O-student",
+    "sourceIndex": 435,
+    "g": 11,
+    "w": 7,
+    "title": "Лексико-грамматический тест — Притчи о животных — Задания",
+    "type": "Лексико-грамматический тест",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/071-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Притчи о животных",
+    "originalTitle": "12102026 11 ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O",
+    "downloadName": "11 класс — Неделя 7 — Лексико-грамматический тест — Притчи о животных — Задания.docx"
+  },
+  {
+    "id": "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O-key",
+    "sourceIndex": 435,
+    "g": 11,
+    "w": 7,
+    "title": "Лексико-грамматический тест — Притчи о животных — Ключи",
+    "type": "Лексико-грамматический тест",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/071-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Притчи о животных",
+    "originalTitle": "12102026 11 ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-15QwRXQugF2dFXThnVvphej4bPypjQr7O",
+    "downloadName": "11 класс — Неделя 7 — Лексико-грамматический тест — Притчи о животных — Ключи.docx"
+  },
+  {
+    "id": "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm-student",
+    "sourceIndex": 448,
+    "g": 11,
+    "w": 8,
+    "title": "Чтение — Значение иностранных языков — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/072-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Значение иностранных языков",
+    "originalTitle": "19102026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm",
+    "downloadName": "11 класс — Неделя 8 — Чтение — Значение иностранных языков — Задания.docx"
+  },
+  {
+    "id": "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm-key",
+    "sourceIndex": 448,
+    "g": 11,
+    "w": 8,
+    "title": "Чтение — Значение иностранных языков — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/072-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Значение иностранных языков",
+    "originalTitle": "19102026 11 ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1GYj5jWKkio6d3Xz01crPoubkW-OTabfm",
+    "downloadName": "11 класс — Неделя 8 — Чтение — Значение иностранных языков — Ключи.docx"
+  },
+  {
+    "id": "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM-student",
+    "sourceIndex": 451,
+    "g": 11,
+    "w": 8,
+    "title": "Аудирование — Дружба и поведение акул — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/073-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Дружба и поведение акул",
+    "originalTitle": "20102026 11 АУДИРОВАНИЕ .docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM",
+    "downloadName": "11 класс — Неделя 8 — Аудирование — Дружба и поведение акул — Задания.docx"
+  },
+  {
+    "id": "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM-key",
+    "sourceIndex": 451,
+    "g": 11,
+    "w": 8,
+    "title": "Аудирование — Дружба и поведение акул — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/073-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Дружба и поведение акул",
+    "originalTitle": "20102026 11 АУДИРОВАНИЕ .docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1QETT-eT3AHeP9uon-Ddome-hDFEIqiNM",
+    "downloadName": "11 класс — Неделя 8 — Аудирование — Дружба и поведение акул — Ключи.docx"
+  },
+  {
+    "id": "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX-student",
+    "sourceIndex": 466,
+    "g": 11,
+    "w": 9,
+    "title": "Аудирование — Бытовые проблемы и помощь друзей — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/077-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Бытовые проблемы и помощь друзей",
+    "originalTitle": "03112026  11 АУДИРОВАНИЕ .docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX",
+    "downloadName": "11 класс — Неделя 9 — Аудирование — Бытовые проблемы и помощь друзей — Задания.docx"
+  },
+  {
+    "id": "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX-key",
+    "sourceIndex": 466,
+    "g": 11,
+    "w": 9,
+    "title": "Аудирование — Бытовые проблемы и помощь друзей — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/077-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Бытовые проблемы и помощь друзей",
+    "originalTitle": "03112026  11 АУДИРОВАНИЕ .docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1JJeYugjgIOzvgSf5Y-VeXjLKi_yktzEX",
+    "downloadName": "11 класс — Неделя 9 — Аудирование — Бытовые проблемы и помощь друзей — Ключи.docx"
+  },
+  {
+    "id": "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY-student",
+    "sourceIndex": 473,
+    "g": 11,
+    "w": 10,
+    "title": "Лексико-грамматический тест — Перу; семейная история — Задания",
+    "type": "Лексико-грамматический тест",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/078-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Перу; семейная история",
+    "originalTitle": "09112026 11 КЛАСС ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY",
+    "downloadName": "11 класс — Неделя 10 — Лексико-грамматический тест — Перу; семейная история — Задания.docx"
+  },
+  {
+    "id": "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY-key",
+    "sourceIndex": 473,
+    "g": 11,
+    "w": 10,
+    "title": "Лексико-грамматический тест — Перу; семейная история — Ключи",
+    "type": "Лексико-грамматический тест",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/078-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Перу; семейная история",
+    "originalTitle": "09112026 11 КЛАСС ЛГТ.docx",
+    "previousTitle": "Лексико-грамматический тест",
+    "pair": "review-1wSIC0wnxU5Y_T3OS3tBORSED9XiUFbEY",
+    "downloadName": "11 класс — Неделя 10 — Лексико-грамматический тест — Перу; семейная история — Ключи.docx"
+  },
+  {
+    "id": "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-student",
+    "sourceIndex": 480,
+    "g": 11,
+    "w": 10,
+    "title": "Пресса и дискуссия — Суеверия в испаноязычном мире — Задания",
+    "type": "Пресса и дискуссия",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/079-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Суеверия в испаноязычном мире",
+    "originalTitle": "10112026 11 КЛАСС ПРЕССА СУЕВЕРИЯ.docx",
+    "previousTitle": "Пресса суеверия",
+    "pair": "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY",
+    "downloadName": "11 класс — Неделя 10 — Пресса и дискуссия — Суеверия в испаноязычном мире — Задания.docx"
+  },
+  {
+    "id": "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY-key",
+    "sourceIndex": 480,
+    "g": 11,
+    "w": 10,
+    "title": "Пресса и дискуссия — Суеверия в испаноязычном мире — Ключи",
+    "type": "Пресса и дискуссия",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/079-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Суеверия в испаноязычном мире",
+    "originalTitle": "10112026 11 КЛАСС ПРЕССА СУЕВЕРИЯ.docx",
+    "previousTitle": "Пресса суеверия",
+    "pair": "review-1PiZBwr6dZF8D-wERKzkpPQ42FswILOBY",
+    "downloadName": "11 класс — Неделя 10 — Пресса и дискуссия — Суеверия в испаноязычном мире — Ключи.docx"
+  },
+  {
+    "id": "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN-student",
+    "sourceIndex": 482,
+    "g": 11,
+    "w": 10,
+    "title": "Чтение — Доверие и осторожность — Задания",
+    "type": "Чтение",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/080-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Доверие и осторожность",
+    "originalTitle": "11112026 11 КЛАСС ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN",
+    "downloadName": "11 класс — Неделя 10 — Чтение — Доверие и осторожность — Задания.docx"
+  },
+  {
+    "id": "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN-key",
+    "sourceIndex": 482,
+    "g": 11,
+    "w": 10,
+    "title": "Чтение — Доверие и осторожность — Ключи",
+    "type": "Чтение",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/080-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Доверие и осторожность",
+    "originalTitle": "11112026 11 КЛАСС ЧТЕНИЕ.docx",
+    "previousTitle": "Чтение",
+    "pair": "review-1RASKr6fgOINAH_zc60iqsRUvsNibpkjN",
+    "downloadName": "11 класс — Неделя 10 — Чтение — Доверие и осторожность — Ключи.docx"
+  },
+  {
+    "id": "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-student",
+    "sourceIndex": 488,
+    "g": 11,
+    "w": 11,
+    "title": "Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Задания",
+    "type": "Олимпиада",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/081-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Преодоление трудностей",
+    "originalTitle": "16112026 11 ФОРМАТ ОЛИМПИАДЫ.docx",
+    "previousTitle": "Формат олимпиады",
+    "pair": "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO",
+    "downloadName": "11 класс — Неделя 11 — Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Задания.docx"
+  },
+  {
+    "id": "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO-key",
+    "sourceIndex": 488,
+    "g": 11,
+    "w": 11,
+    "title": "Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Ключи",
+    "type": "Олимпиада",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/081-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Преодоление трудностей",
+    "originalTitle": "16112026 11 ФОРМАТ ОЛИМПИАДЫ.docx",
+    "previousTitle": "Формат олимпиады",
+    "pair": "review-1gjQRRsn5oxkLRUIw1YzmGeQVQocKHqLO",
+    "downloadName": "11 класс — Неделя 11 — Олимпиада — Преодоление трудностей — Задания в формате олимпиады — Ключи.docx"
+  },
+  {
+    "id": "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-student",
+    "sourceIndex": 494,
+    "g": 11,
+    "w": 11,
+    "title": "Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Задания",
+    "type": "Письмо",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/083-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Детские книги и русская литература",
+    "originalTitle": "18112026 11 ПИСЬМО.docx",
+    "previousTitle": "Письмо в формате ЕГЭ",
+    "pair": "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1",
+    "downloadName": "11 класс — Неделя 11 — Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Задания.docx"
+  },
+  {
+    "id": "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1-key",
+    "sourceIndex": 494,
+    "g": 11,
+    "w": 11,
+    "title": "Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Образец ответа",
+    "type": "Письмо",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/083-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Детские книги и русская литература",
+    "originalTitle": "18112026 11 ПИСЬМО.docx",
+    "previousTitle": "Письмо в формате ЕГЭ",
+    "pair": "review-1tq8d1zJiOBFonx2C-_PR5a4PJfojOQU1",
+    "downloadName": "11 класс — Неделя 11 — Письмо — Детские книги и русская литература — Письмо в формате ЕГЭ — Образец ответа.docx"
+  },
+  {
+    "id": "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb-student",
+    "sourceIndex": 531,
+    "g": 11,
+    "w": 14,
+    "title": "Аудирование — Профессии и профессиональный выбор — Задания",
+    "type": "Аудирование",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/087-student.docx",
+    "local": true,
+    "desc": "Задания отделены от ключа. Исходное оформление сохранено.",
+    "topic": "Профессии и профессиональный выбор",
+    "originalTitle": "08122026 11  АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb",
+    "downloadName": "11 класс — Неделя 14 — Аудирование — Профессии и профессиональный выбор — Задания.docx"
+  },
+  {
+    "id": "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb-key",
+    "sourceIndex": 531,
+    "g": 11,
+    "w": 14,
+    "title": "Аудирование — Профессии и профессиональный выбор — Ключи",
+    "type": "Аудирование",
+    "role": "key",
+    "format": "DOCX",
+    "url": "files/reviewed/087-key.docx",
+    "local": true,
+    "desc": "Ответы и методика из исходного документа; не новая редакция ключа.",
+    "topic": "Профессии и профессиональный выбор",
+    "originalTitle": "08122026 11  АУДИРОВАНИЕ.docx",
+    "previousTitle": "Аудирование",
+    "pair": "review-1-FaYVjRlKiKhfaI78Ljtqj0YmgUb_BDb",
+    "downloadName": "11 класс — Неделя 14 — Аудирование — Профессии и профессиональный выбор — Ключи.docx"
+  },
+  {
+    "id": "review-13MmkShzIrN4vvlDphruGxU3QLEP-MG20-student",
+    "g": 11,
+    "w": 13,
+    "title": "Письмо — Экономика совместного потребления: совместные поездки — Письмо в формате ЕГЭ — Задания",
+    "type": "Письмо",
+    "role": "student",
+    "format": "DOCX",
+    "url": "files/reviewed/010-student.docx",
+    "local": true,
+    "desc": "Исправлено имя адресата: Javier. Задание открытое; готового образца ответа в исходнике нет.",
+    "topic": "Экономика совместного потребления: совместные поездки",
+    "previousTitle": "Письмо — требуется проверка формулировки",
+    "downloadName": "11 класс — Неделя 13 — Письмо — Экономика совместного потребления– совместные поездки — Письмо в формате ЕГЭ — Задания.docx"
   }
 ];
