@@ -7,6 +7,9 @@ const el=(tag,cls,content)=>{const e=document.createElement(tag);if(cls)e.classN
 const uniq=arr=>[...new Set(arr.filter(Boolean))];
 const uniqueFiles=arr=>[...new Map(arr.filter(Boolean).map(d=>[d.id,d])).values()];
 const isMedia=d=>Boolean(d&&['MP3','MP4','MPEG','WEBM','WAV'].includes(d.format));
+const gradeList=d=>d.grades||[d.g];
+const gradeLabel=d=>gradeList(d).length>1?gradeList(d).join("–")+" классы":d.g+" класс";
+const gradeMatches=(d,g)=>g==="all"||gradeList(d).some(n=>String(n)===g);
 const isVideo=d=>Boolean(d&&['MP4','MPEG','WEBM'].includes(d.format));
 const normalize=v=>String(v||"").toLocaleLowerCase("ru").replace(/ё/g,"е").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const icons={
@@ -121,7 +124,7 @@ for(const d of cards){
   const subject=[...d.topics,...d.types].join(' ');
   const alias=vocab.filter(([rx])=>rx.test(subject)).map(([_,s])=>s).join(' ');
   d.searchExact=normalize([d.topic,d.title,...d.topics].join(' '));d.searchAlias=normalize(alias);d.searchRaw=normalize(raw);
-  d.searchIndex=normalize([raw,alias,...d.groups,...d.groups.map(g=>themeEs.get(g)),d.g+' класс '+d.g+' grado',d.w?'неделя '+d.w+' semana '+d.w:'дополнительные материалы',...d.exam.map(k=>examOptions[k])].join(' '));
+  d.searchIndex=normalize([raw,alias,...d.groups,...d.groups.map(g=>themeEs.get(g)),gradeList(d).map(g=>g+' класс '+g+' grado').join(' '),d.w?'неделя '+d.w+' semana '+d.w:'дополнительные материалы',...d.exam.map(k=>examOptions[k])].join(' '));
 }
 const recentCards=cards.filter(d=>d.recent&&(d.role==='student'||(d.role==='key'&&!teacherToStudents.has(d.id))));
 const sections={
@@ -165,7 +168,7 @@ function setOptions(id,items,field,label,labels={}){
 }
 function refreshFilters(){
   // Cascading facets keep previous choices whenever they still exist.
-  let scope=baseFor(state.role).filter(d=>collectionMatch(d,state.collection)&&(state.grade==='all'||String(d.g)===state.grade));
+  let scope=baseFor(state.role).filter(d=>collectionMatch(d,state.collection)&&gradeMatches(d,state.grade));
   setOptions('week-filter',scope.map(d=>String(d.w||0)),'week','Все недели',Object.fromEntries(uniq(scope.map(d=>String(d.w||0))).map(w=>[w,w==='0'?'Без недели / доп. материалы':'Неделя '+w])));
   scope=scope.filter(d=>state.week==='all'||String(d.w||0)===state.week);
   setOptions('group-filter',scope.flatMap(d=>d.groups),'group','Все разделы');
@@ -227,7 +230,7 @@ function filterChange(field,value,clear=[]){state[field]=value;state.page=1;stat
 function filteredCards(){
   const base=baseFor(state.role);
   if(state.item){const d=cardById.get(state.item);return d?[d]:[]}
-  return base.filter(d=>collectionMatch(d,state.collection)&&(state.grade==='all'||String(d.g)===state.grade)&&(state.week==='all'||String(d.w||0)===state.week)&&(state.type==='all'||d.types.includes(state.type))&&(state.group==='all'||d.groups.includes(state.group))&&(state.topic==='all'||d.topics.includes(state.topic))&&(state.exam==='all'||d.exam.includes(state.exam))&&(state.status==='all'||d.status===state.status)&&(!state.local||d.local)&&(!state.media||matchesMedia(d))&&matchesSearch(d,state.query));
+  return base.filter(d=>collectionMatch(d,state.collection)&&gradeMatches(d,state.grade)&&(state.week==='all'||String(d.w||0)===state.week)&&(state.type==='all'||d.types.includes(state.type))&&(state.group==='all'||d.groups.includes(state.group))&&(state.topic==='all'||d.topics.includes(state.topic))&&(state.exam==='all'||d.exam.includes(state.exam))&&(state.status==='all'||d.status===state.status)&&(!state.local||d.local)&&(!state.media||matchesMedia(d))&&matchesSearch(d,state.query));
 }
 function dateRank(d){if(d.added)return Number(d.added.replaceAll('-',''));if(d.recent)return 20261222;let m=String(d.date||'').match(/^(\d\d)\.(\d\d)\.(\d{4})$/);if(!m)m=String(d.originalTitle||'').match(/^(\d\d)(\d\d)(20\d\d)/);return m?Number(m[3]+m[2]+m[1]):0}
 function sortItems(items){
@@ -381,7 +384,7 @@ function shareButton(d){
 function makeCard(d){
   const card=el('article','material-card'+(d.local?' ready':'')+(d.media?.length?' bundle-card':''));card.dataset.id=d.id;
   const top=el('div','card-top'),meta=el('div','meta');
-  [d.g+' класс',d.w?'Неделя '+d.w:'Доп. материалы',d.type].forEach(t=>meta.append(el('span','',t)));
+  [gradeLabel(d),d.w?'Неделя '+d.w:'Доп. материалы',d.type].forEach(t=>meta.append(el('span','',t)));
   top.append(meta,favoriteButton(d));card.append(top,el('h3','',d.topic||d.title));
   const detail=detailText(d);if(detail)card.append(el('p','subtitle',detail));
   const statuses=el('div','status-line');
@@ -407,7 +410,7 @@ function makeCard(d){
 function showKit(items,opener){
   if(!items.length)return;kitOpener=opener;
   $('kit-title').textContent=items.length===1?items[0].topic||items[0].title:'Связанные материалы';
-  $('kit-kind').textContent=items.length===1?items[0].g+' класс · '+items[0].type:'Связанные файлы';
+  $('kit-kind').textContent=items.length===1?gradeLabel(items[0])+' · '+items[0].type:'Связанные файлы';
   const area=$('kit-content');area.replaceChildren();
   for(const d of items){if(items.length>1)area.append(el('h3','',d.topic||d.title));if(d.role==='archive')area.append(el('p','archive-warning',d.desc));
     const files=el('div','bundle-files');bundleContent(d,files);area.append(files);
@@ -460,7 +463,7 @@ function zipButton(d){
         entries.push({name:'Ссылки на остальные файлы.txt',bytes:enc.encode('Aula docente — '+d.topic+'\n\n'+links.map(f=>(f.role==='key'?'Для преподавателя: ':'')+f.title+'\n'+new URL(f.url,location.href).href).join('\n\n')+'\n\nПрава на Google Диске остаются прежними.\n')})
       }
       if(!entries.length||!entries.some(e=>e.name!=='Ссылки на остальные файлы.txt'))throw Error('Нет доступных файлов');
-      const blob=zipBlob(entries),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download=safeName(d.g+' класс — '+d.topic)+' — комплект.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+      const blob=zipBlob(entries),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download=safeName(gradeLabel(d)+' — '+d.topic)+' — комплект.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
       notify(failed.length?'ZIP создан; часть файлов добавлена ссылками.':'Комплект скачивается.')
     }catch{notify('Не удалось создать ZIP. Скачайте файлы по отдельности.')}
     finally{b.innerHTML=svg('zip');b.append(document.createTextNode('ZIP · '+local.length+(outside.length?' + ссылки':'')));b.disabled=false}

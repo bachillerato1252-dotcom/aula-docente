@@ -751,5 +751,32 @@ window.MEDIA_BUNDLES = [
     ],
     "teacher": [],
     "source": []
+  },
+  {
+    "id": "kit-10-17-solidaridad-audio",
+    "media": [
+      "10-17-solidaridad-audio"
+    ],
+    "docs": [
+      "10-17-solidaridad-audio-student"
+    ],
+    "teacher": [
+      "10-17-solidaridad-audio-key",
+      "10-17-solidaridad-audio-transcript"
+    ],
+    "source": []
+  },
+  {
+    "id": "kit-10-11-codigo-cultural",
+    "media": [
+      "10-11-codigo-cultural-audio"
+    ],
+    "docs": [
+      "10-11-codigo-cultural-metodica"
+    ],
+    "teacher": [
+      "10-11-codigo-cultural-transcript"
+    ],
+    "source": []
   }
 ];
