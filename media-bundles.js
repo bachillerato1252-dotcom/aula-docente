@@ -727,5 +727,29 @@ window.MEDIA_BUNDLES = [
       "1LS0gaYB_JyXJV3ozSo8ocM15pekZktxG"
     ],
     "source": []
+  },
+  {
+    "id": "kit-11-17-milagros-audio",
+    "media": [
+      "11-17-milagros-audio"
+    ],
+    "docs": [
+      "11-17-milagros-audio-student"
+    ],
+    "teacher": [
+      "11-17-milagros-audio-key",
+      "11-17-milagros-audio-transcript"
+    ],
+    "source": []
+  },
+  {
+    "id": "kit-8-16-zetlandia",
+    "media": [],
+    "docs": [
+      "8-16-zetlandia-kit",
+      "8-16-zetlandia-instructions"
+    ],
+    "teacher": [],
+    "source": []
   }
 ];

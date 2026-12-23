@@ -57,8 +57,9 @@ function makeStudentCard(primary,id,docs,media,teacher,sources=[]){
     status='incomplete';statusLabel='Есть материал на подготовке';
     warning='Часть комплекта требует проверки; исходник не включён в готовые файлы.';
   }
-  const recent=members.some(f=>f.local&&f.url.startsWith('files/reviewed/'));
-  const d={...primary,id,role:'student',type,types,topics,docs,media,teacher,sources,files:members,local:members.some(f=>f.local),status,statusLabel,warning,recent};
+  const added=members.map(f=>f.added||'').sort().at(-1)||'';
+  const recent=Boolean(added)||members.some(f=>f.local&&f.url.startsWith('files/reviewed/'));
+  const d={...primary,id,role:'student',type,types,topics,docs,media,teacher,sources,files:members,local:members.some(f=>f.local),status,statusLabel,warning,recent,added};
   studentCards.push(d);
   for(const f of [...docs,...media])fileToCard.set(f.id,d);
   for(const f of teacher){if(!teacherToStudents.has(f.id))teacherToStudents.set(f.id,[]);teacherToStudents.get(f.id).push(d)}
@@ -70,13 +71,13 @@ for(const b of window.MEDIA_BUNDLES||[]){
   const teachers=b.teacher.map(id=>originalById.get(id)).filter(Boolean);
   const sources=b.source.map(id=>originalById.get(id)).filter(Boolean);
   const primary=docs.find(f=>f.role==='student')||media.find(f=>f.role==='student');
-  if(!primary||!media.some(isMedia))continue;
+  if(!primary||(!media.some(isMedia)&&docs.length<2))continue;
   makeStudentCard(primary,b.id,docs,media,teachers,sources);
   [...docs,...media].filter(f=>f.role==='student').forEach(f=>bundledIds.add(f.id))
 }
 for(const f of allData.filter(d=>d.role==='student'&&!bundledIds.has(d.id)))
   makeStudentCard(f,f.id,isMedia(f)?[]:[f],isMedia(f)?[f]:[],pairedKeys(f));
-const auxiliaryCards=allData.filter(f=>f.role!=='student').map(f=>({...f,files:[f],types:[f.type],topics:[f.topic],status:f.role==='archive'?'archive':f.role==='source'?'source':'standalone',statusLabel:f.role==='archive'?'Нужна проверка':f.role==='source'?'Исходник':'Для преподавателя',recent:f.local&&f.url.startsWith('files/reviewed/')}));
+const auxiliaryCards=allData.filter(f=>f.role!=='student').map(f=>({...f,files:[f],types:[f.type],topics:[f.topic],status:f.role==='archive'?'archive':f.role==='source'?'source':'standalone',statusLabel:f.role==='archive'?'Нужна проверка':f.role==='source'?'Исходник':'Для преподавателя',recent:Boolean(f.added)||(f.local&&f.url.startsWith('files/reviewed/'))}));
 const cards=[...studentCards,...auxiliaryCards];
 const cardById=new Map(cards.map(d=>[d.id,d]));
 for(const id of [...favorites])if(!cardById.has(id)){if(fileToCard.has(id))favorites.add(fileToCard.get(id).id);favorites.delete(id)}
@@ -116,7 +117,7 @@ function examTags(d){
 for(const d of cards){
   d.groups=categoriesFor(d);
   d.exam=examTags(d);
-  const raw=[d.title,d.topic,d.originalTitle,d.previousTitle,d.type,d.group,d.date,...d.types,...d.topics,...d.files.flatMap(f=>[f.title,f.topic,f.originalTitle,f.previousTitle,f.format,f.desc])].filter(Boolean).join(' ');
+  const raw=[d.title,d.topic,d.originalTitle,d.previousTitle,d.type,d.group,d.date,...d.types,...d.topics,...d.files.flatMap(f=>[f.title,f.topic,f.originalTitle,f.previousTitle,f.format,f.desc,f.keywords])].filter(Boolean).join(' ');
   const subject=[...d.topics,...d.types].join(' ');
   const alias=vocab.filter(([rx])=>rx.test(subject)).map(([_,s])=>s).join(' ');
   d.searchExact=normalize([d.topic,d.title,...d.topics].join(' '));d.searchAlias=normalize(alias);d.searchRaw=normalize(raw);
@@ -126,7 +127,7 @@ const recentCards=cards.filter(d=>d.recent&&(d.role==='student'||(d.role==='key'
 const sections={
   student:["Материалы к урокам","Задания, записи и отдельные файлы с ключами."],
   key:["Ключи и методика","Файлы для преподавателя: ответы, транскрипции и рекомендации."],
-  recent:["Недавно обновлены","Материалы, добавленные или разделённые при обновлении 22.12.2026."],
+  recent:["Недавно обновлены","Новые материалы с меткой NEW и ранее обновлённые комплекты."],
   favorites:["Избранное","Ваши сохранённые материалы в этом браузере."],
   archive:["На подготовке","Материалы, требующие уточнений. Не раздавайте ученикам до исправления."],
   source:["Исходники","Оригиналы и дубликаты. Для уроков используйте готовые версии."]
@@ -228,13 +229,13 @@ function filteredCards(){
   if(state.item){const d=cardById.get(state.item);return d?[d]:[]}
   return base.filter(d=>collectionMatch(d,state.collection)&&(state.grade==='all'||String(d.g)===state.grade)&&(state.week==='all'||String(d.w||0)===state.week)&&(state.type==='all'||d.types.includes(state.type))&&(state.group==='all'||d.groups.includes(state.group))&&(state.topic==='all'||d.topics.includes(state.topic))&&(state.exam==='all'||d.exam.includes(state.exam))&&(state.status==='all'||d.status===state.status)&&(!state.local||d.local)&&(!state.media||matchesMedia(d))&&matchesSearch(d,state.query));
 }
-function dateRank(d){if(d.recent)return 20261222;let m=String(d.date||'').match(/^(\d\d)\.(\d\d)\.(\d{4})$/);if(!m)m=String(d.originalTitle||'').match(/^(\d\d)(\d\d)(20\d\d)/);return m?Number(m[3]+m[2]+m[1]):0}
+function dateRank(d){if(d.added)return Number(d.added.replaceAll('-',''));if(d.recent)return 20261222;let m=String(d.date||'').match(/^(\d\d)\.(\d\d)\.(\d{4})$/);if(!m)m=String(d.originalTitle||'').match(/^(\d\d)(\d\d)(20\d\d)/);return m?Number(m[3]+m[2]+m[1]):0}
 function sortItems(items){
   const terms=queryWords(state.query);const relevance=d=>terms.reduce((score,t)=>score+(d.searchExact.includes(t)?8:d.searchAlias.includes(t)?5:d.searchRaw.includes(t)?3:1),0);
   const name=(a,b)=>String(a.topic||a.title).localeCompare(String(b.topic||b.title),'ru')||a.g-b.g||(a.w||99)-(b.w||99);
   const week=(a,b)=>(a.w||99)-(b.w||99)||a.g-b.g||name(a,b);
   const prepared={complete:4,paired:3,standalone:2,incomplete:1,source:0,archive:0};
-  return items.sort((a,b)=>state.sort==='name'?name(a,b):state.sort==='week'?week(a,b):state.sort==='recent'?dateRank(b)-dateRank(a)||b.w-a.w||name(a,b):(terms.length?relevance(b)-relevance(a):0)||(prepared[b.status]||0)-(prepared[a.status]||0)||Number(b.local)-Number(a.local)||a.g-b.g||week(a,b))
+  return items.sort((a,b)=>state.sort==='name'?name(a,b):state.sort==='week'?week(a,b):state.sort==='recent'?dateRank(b)-dateRank(a)||b.w-a.w||name(a,b):(terms.length?relevance(b)-relevance(a):0)||Number(Boolean(b.added))-Number(Boolean(a.added))||(prepared[b.status]||0)-(prepared[a.status]||0)||Number(b.local)-Number(a.local)||a.g-b.g||week(a,b))
 }
 function updateCounts(){
   for(const role of Object.keys(sections))$(role+'-tab-count').textContent=baseFor(role).length;
@@ -286,6 +287,7 @@ function favoriteButton(d){
 }
 function formatLabel(d){return ['DOC','DOCX'].includes(d.format)?'Word · '+d.format:d.format}
 function fileLabel(f,kind,index=0,total=1){
+  if(f.fileLabel)return f.fileLabel;
   if(kind==='media')return (isVideo(f)?'Видеозапись':'Аудиозапись')+(total>1?' '+(index+1):'');
   if(kind==='teacher'){
     let raw=normalize([f.title,f.originalTitle,f.pairLabel].join(' '));
@@ -384,7 +386,8 @@ function makeCard(d){
   const detail=detailText(d);if(detail)card.append(el('p','subtitle',detail));
   const statuses=el('div','status-line');
   statuses.append(el('span','status-pill '+d.status,d.statusLabel));
-  if(d.recent)statuses.append(el('span','status-pill recent','Обновлено 22.12'));
+  if(d.added)statuses.append(el('span','status-pill new','NEW · '+d.added.slice(8,10)+'.'+d.added.slice(5,7)));
+  else if(d.recent)statuses.append(el('span','status-pill recent','Обновлено 22.12'));
   card.append(statuses);
   if(d.role==='archive')card.append(el('p','archive-warning',d.desc||'Нужна проверка.'));
   else if(d.role==='source'&&d.desc)card.append(el('p','description',d.desc));
